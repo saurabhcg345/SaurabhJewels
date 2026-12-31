@@ -1,0 +1,152 @@
+[
+  {
+    "id": "P0",
+    "name": "Anniversary \u00b7 Aara",
+    "items": {
+      "SJ021": 1,
+      "SJ041": 1
+    },
+    "discount": 4,
+    "occasion": "Anniversary"
+  },
+  {
+    "id": "P1",
+    "name": "Birthday \u00b7 Noor",
+    "items": {
+      "SJ022": 1,
+      "SJ042": 1
+    },
+    "discount": 5,
+    "occasion": "Birthday"
+  },
+  {
+    "id": "P2",
+    "name": "Wedding \u00b7 Leela",
+    "items": {
+      "SJ023": 1,
+      "SJ043": 1
+    },
+    "discount": 6,
+    "occasion": "Wedding"
+  },
+  {
+    "id": "P3",
+    "name": "Festival \u00b7 Tara",
+    "items": {
+      "SJ024": 1,
+      "SJ044": 1
+    },
+    "discount": 7,
+    "occasion": "Festival"
+  },
+  {
+    "id": "P4",
+    "name": "Everyday elegance \u00b7 Veda",
+    "items": {
+      "SJ025": 1,
+      "SJ045": 1
+    },
+    "discount": 8,
+    "occasion": "Everyday elegance"
+  },
+  {
+    "id": "P5",
+    "name": "Professional wear \u00b7 Nila",
+    "items": {
+      "SJ026": 1,
+      "SJ046": 1
+    },
+    "discount": 9,
+    "occasion": "Professional wear"
+  },
+  {
+    "id": "P6",
+    "name": "Couple \u00b7 Isha",
+    "items": {
+      "SJ027": 1,
+      "SJ047": 1
+    },
+    "discount": 4,
+    "occasion": "Couple"
+  },
+  {
+    "id": "P7",
+    "name": "Anniversary \u00b7 Pari",
+    "items": {
+      "SJ028": 1,
+      "SJ048": 1
+    },
+    "discount": 5,
+    "occasion": "Anniversary"
+  },
+  {
+    "id": "P8",
+    "name": "Birthday \u00b7 Meera",
+    "items": {
+      "SJ029": 1,
+      "SJ049": 1
+    },
+    "discount": 6,
+    "occasion": "Birthday"
+  },
+  {
+    "id": "P9",
+    "name": "Wedding \u00b7 Avni",
+    "items": {
+      "SJ030": 1,
+      "SJ050": 1
+    },
+    "discount": 7,
+    "occasion": "Wedding"
+  },
+  {
+    "id": "P10",
+    "name": "Festival \u00b7 Jiya",
+    "items": {
+      "SJ031": 1,
+      "SJ051": 1
+    },
+    "discount": 8,
+    "occasion": "Festival"
+  },
+  {
+    "id": "P11",
+    "name": "Everyday elegance \u00b7 Indu",
+    "items": {
+      "SJ032": 1,
+      "SJ052": 1
+    },
+    "discount": 9,
+    "occasion": "Everyday elegance"
+  },
+  {
+    "id": "P12",
+    "name": "Professional wear \u00b7 Ruhi",
+    "items": {
+      "SJ033": 1,
+      "SJ053": 1
+    },
+    "discount": 4,
+    "occasion": "Professional wear"
+  },
+  {
+    "id": "P13",
+    "name": "Couple \u00b7 Kavya",
+    "items": {
+      "SJ034": 1,
+      "SJ054": 1
+    },
+    "discount": 5,
+    "occasion": "Couple"
+  },
+  {
+    "id": "P14",
+    "name": "Anniversary \u00b7 Rhea",
+    "items": {
+      "SJ035": 1,
+      "SJ055": 1
+    },
+    "discount": 6,
+    "occasion": "Anniversary"
+  }
+]

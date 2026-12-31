@@ -1,0 +1,7377 @@
+[
+  {
+    "id": "SJ001",
+    "name": "Aara Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Moonlit Court",
+    "short": "Traditional ring in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Moonlit Court interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 3.02,
+    "non": 0.02,
+    "net": 3.0,
+    "gem": "Diamond",
+    "qty": 1,
+    "ct": 0.1,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 1800,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Diamond",
+      "Lab-grown-diamond",
+      "Aquamarine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday",
+      "Special occasion"
+    ],
+    "style": "Traditional",
+    "stock": 2,
+    "photo": "SJ001",
+    "detail": "SJ001d",
+    "featured": true
+  },
+  {
+    "id": "SJ002",
+    "name": "Noor Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Deccan Rose",
+    "short": "Contemporary ring in Rose gold 18K.",
+    "description": "A ruby motif anchors this Deccan Rose interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 3.166,
+    "non": 0.04,
+    "net": 3.126,
+    "gem": "Ruby",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Ruby",
+      "Amethyst",
+      "Topaz"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Contemporary",
+    "stock": 3,
+    "photo": "SJ002",
+    "detail": "SJ002d",
+    "featured": false
+  },
+  {
+    "id": "SJ003",
+    "name": "Leela Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Silk Road",
+    "short": "Minimalist ring in White gold 18K.",
+    "description": "A sapphire motif anchors this Silk Road interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "White gold 18K",
+    "type": "White gold",
+    "purity": "18K",
+    "gross": 3.312,
+    "non": 0.06,
+    "net": 3.252,
+    "gem": "Sapphire",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "White gold 18K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Sapphire",
+      "Garnet",
+      "Peridot"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Special occasion"
+    ],
+    "style": "Minimalist",
+    "stock": 4,
+    "photo": "SJ003",
+    "detail": "SJ003d",
+    "featured": false
+  },
+  {
+    "id": "SJ004",
+    "name": "Tara Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Jade Garden",
+    "short": "Statement ring in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Jade Garden interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 3.398,
+    "non": 0.02,
+    "net": 3.378,
+    "gem": "Emerald",
+    "qty": 1,
+    "ct": 0.1,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 1830,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Emerald",
+      "Aquamarine",
+      "Opal"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Special occasion"
+    ],
+    "style": "Statement",
+    "stock": 5,
+    "photo": "SJ004",
+    "detail": "SJ004d",
+    "featured": false
+  },
+  {
+    "id": "SJ005",
+    "name": "Veda Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Dawn",
+    "short": "Vintage-inspired ring in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Dawn interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 3.544,
+    "non": 0.04,
+    "net": 3.504,
+    "gem": "Diamond",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Topaz",
+      "Pearl"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 6,
+    "photo": "SJ005",
+    "detail": "SJ005d",
+    "featured": false
+  },
+  {
+    "id": "SJ006",
+    "name": "Nila Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Lotus Lake",
+    "short": "Luxury ring in Rose gold 18K.",
+    "description": "A ruby motif anchors this Lotus Lake interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 3.69,
+    "non": 0.06,
+    "net": 3.63,
+    "gem": "Ruby",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Peridot",
+      "Citrine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Daily wear",
+      "Wedding",
+      "Special occasion"
+    ],
+    "style": "Luxury",
+    "stock": 2,
+    "photo": "SJ006",
+    "detail": "SJ006d",
+    "featured": false
+  },
+  {
+    "id": "SJ007",
+    "name": "Isha Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Monsoon",
+    "short": "Traditional ring in Platinum 950.",
+    "description": "A sapphire motif anchors this Monsoon interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Platinum 950",
+    "type": "Platinum",
+    "purity": "950",
+    "gross": 3.776,
+    "non": 0.02,
+    "net": 3.756,
+    "gem": "Sapphire",
+    "qty": 1,
+    "ct": 0.1,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 1860,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Platinum 950",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Opal",
+      "Tourmaline"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Office wear",
+      "Engagement",
+      "Special occasion"
+    ],
+    "style": "Traditional",
+    "stock": 3,
+    "photo": "SJ007",
+    "detail": "SJ007d",
+    "featured": false
+  },
+  {
+    "id": "SJ008",
+    "name": "Pari Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Sun Temple",
+    "short": "Contemporary ring in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Sun Temple interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 3.922,
+    "non": 0.04,
+    "net": 3.882,
+    "gem": "Emerald",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Pearl",
+      "Tanzanite"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Special occasion",
+      "Anniversary"
+    ],
+    "style": "Contemporary",
+    "stock": 4,
+    "photo": "SJ008",
+    "detail": "SJ008d",
+    "featured": false
+  },
+  {
+    "id": "SJ009",
+    "name": "Meera Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Nocturne",
+    "short": "Minimalist ring in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Nocturne interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 4.068,
+    "non": 0.06,
+    "net": 4.008,
+    "gem": "Diamond",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Silver 925",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Citrine",
+      "Lab-grown-diamond"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday",
+      "Special occasion"
+    ],
+    "style": "Minimalist",
+    "stock": 5,
+    "photo": "SJ009",
+    "detail": "SJ009d",
+    "featured": false
+  },
+  {
+    "id": "SJ010",
+    "name": "Avni Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Petal",
+    "short": "Statement ring in Rose gold 18K.",
+    "description": "A ruby motif anchors this Petal interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 4.154,
+    "non": 0.02,
+    "net": 4.134,
+    "gem": "Ruby",
+    "qty": 1,
+    "ct": 0.1,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 1890,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Silver 925",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Tourmaline",
+      "Amethyst"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Statement",
+    "stock": 6,
+    "photo": "SJ010",
+    "detail": "SJ010d",
+    "featured": false
+  },
+  {
+    "id": "SJ011",
+    "name": "Jiya Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "River Song",
+    "short": "Vintage-inspired ring in Silver 925.",
+    "description": "A sapphire motif anchors this River Song interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Silver 925",
+    "type": "Silver",
+    "purity": "925",
+    "gross": 4.3,
+    "non": 0.04,
+    "net": 4.26,
+    "gem": "Sapphire",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Silver 925",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Tanzanite",
+      "Garnet"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Special occasion"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 2,
+    "photo": "SJ011",
+    "detail": "SJ011d",
+    "featured": false
+  },
+  {
+    "id": "SJ012",
+    "name": "Indu Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Heirloom",
+    "short": "Luxury ring in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Heirloom interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 4.446,
+    "non": 0.06,
+    "net": 4.386,
+    "gem": "Emerald",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Silver 925",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Lab-grown-diamond",
+      "Aquamarine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Special occasion"
+    ],
+    "style": "Luxury",
+    "stock": 3,
+    "photo": "SJ012",
+    "detail": "SJ012d",
+    "featured": false
+  },
+  {
+    "id": "SJ013",
+    "name": "Ruhi Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Moonlit Court",
+    "short": "Traditional ring in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Moonlit Court interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 4.532,
+    "non": 0.02,
+    "net": 4.512,
+    "gem": "Diamond",
+    "qty": 1,
+    "ct": 0.1,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 1920,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Diamond",
+      "Amethyst",
+      "Topaz"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Traditional",
+    "stock": 4,
+    "photo": "SJ013",
+    "detail": "SJ013d",
+    "featured": false
+  },
+  {
+    "id": "SJ014",
+    "name": "Kavya Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Deccan Rose",
+    "short": "Contemporary ring in Rose gold 18K.",
+    "description": "A ruby motif anchors this Deccan Rose interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 4.678,
+    "non": 0.04,
+    "net": 4.638,
+    "gem": "Ruby",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Ruby",
+      "Garnet",
+      "Peridot"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Daily wear",
+      "Wedding",
+      "Special occasion"
+    ],
+    "style": "Contemporary",
+    "stock": 5,
+    "photo": "SJ014",
+    "detail": "SJ014d",
+    "featured": false
+  },
+  {
+    "id": "SJ015",
+    "name": "Rhea Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Silk Road",
+    "short": "Minimalist ring in White gold 18K.",
+    "description": "A sapphire motif anchors this Silk Road interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "White gold 18K",
+    "type": "White gold",
+    "purity": "18K",
+    "gross": 4.824,
+    "non": 0.06,
+    "net": 4.764,
+    "gem": "Sapphire",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "White gold 18K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Sapphire",
+      "Aquamarine",
+      "Opal"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Office wear",
+      "Engagement",
+      "Special occasion"
+    ],
+    "style": "Minimalist",
+    "stock": 6,
+    "photo": "SJ015",
+    "detail": "SJ015d",
+    "featured": false
+  },
+  {
+    "id": "SJ016",
+    "name": "Sona Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Jade Garden",
+    "short": "Statement ring in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Jade Garden interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 4.91,
+    "non": 0.02,
+    "net": 4.89,
+    "gem": "Emerald",
+    "qty": 1,
+    "ct": 0.1,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 1950,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Emerald",
+      "Topaz",
+      "Pearl"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Special occasion",
+      "Anniversary"
+    ],
+    "style": "Statement",
+    "stock": 2,
+    "photo": "SJ016",
+    "detail": "SJ016d",
+    "featured": false
+  },
+  {
+    "id": "SJ017",
+    "name": "Asha Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Dawn",
+    "short": "Vintage-inspired ring in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Dawn interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 5.056,
+    "non": 0.04,
+    "net": 5.016,
+    "gem": "Diamond",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Peridot",
+      "Citrine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday",
+      "Special occasion"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 3,
+    "photo": "SJ017",
+    "detail": "SJ017d",
+    "featured": false
+  },
+  {
+    "id": "SJ018",
+    "name": "Anvi Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Lotus Lake",
+    "short": "Luxury ring in Rose gold 18K.",
+    "description": "A ruby motif anchors this Lotus Lake interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 5.202,
+    "non": 0.06,
+    "net": 5.142,
+    "gem": "Ruby",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Opal",
+      "Tourmaline"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Luxury",
+    "stock": 4,
+    "photo": "SJ018",
+    "detail": "SJ018d",
+    "featured": false
+  },
+  {
+    "id": "SJ019",
+    "name": "Diya Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Monsoon",
+    "short": "Traditional ring in Platinum 950.",
+    "description": "A sapphire motif anchors this Monsoon interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Platinum 950",
+    "type": "Platinum",
+    "purity": "950",
+    "gross": 5.288,
+    "non": 0.02,
+    "net": 5.268,
+    "gem": "Sapphire",
+    "qty": 1,
+    "ct": 0.1,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 1980,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Platinum 950",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Pearl",
+      "Tanzanite"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Special occasion"
+    ],
+    "style": "Traditional",
+    "stock": 5,
+    "photo": "SJ019",
+    "detail": "SJ019d",
+    "featured": false
+  },
+  {
+    "id": "SJ020",
+    "name": "Ira Ring",
+    "category": "Rings",
+    "tags": [
+      "Ring",
+      "Engagement"
+    ],
+    "collection": "Sun Temple",
+    "short": "Contemporary ring in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Sun Temple interpretation of the ring. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 5.434,
+    "non": 0.04,
+    "net": 5.394,
+    "gem": "Emerald",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Citrine",
+      "Lab-grown-diamond"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Special occasion"
+    ],
+    "style": "Contemporary",
+    "stock": 6,
+    "photo": "SJ020",
+    "detail": "SJ020d",
+    "featured": false
+  },
+  {
+    "id": "SJ021",
+    "name": "Aara Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Petal",
+    "short": "Contemporary pendant in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Petal interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 7.06,
+    "non": 0.06,
+    "net": 7.0,
+    "gem": "Diamond",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Diamond",
+      "Lab-grown-diamond",
+      "Aquamarine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday",
+      "Special occasion"
+    ],
+    "style": "Contemporary",
+    "stock": 2,
+    "photo": "SJ021",
+    "detail": "SJ021d",
+    "featured": true
+  },
+  {
+    "id": "SJ022",
+    "name": "Noor Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "River Song",
+    "short": "Minimalist pendant in Rose gold 18K.",
+    "description": "A ruby motif anchors this River Song interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 7.414,
+    "non": 0.12,
+    "net": 7.294,
+    "gem": "Ruby",
+    "qty": 6,
+    "ct": 0.6,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2010,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Ruby",
+      "Amethyst",
+      "Topaz"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Minimalist",
+    "stock": 3,
+    "photo": "SJ022",
+    "detail": "SJ022d",
+    "featured": false
+  },
+  {
+    "id": "SJ023",
+    "name": "Leela Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Heirloom",
+    "short": "Statement pendant in White gold 18K.",
+    "description": "A sapphire motif anchors this Heirloom interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "White gold 18K",
+    "type": "White gold",
+    "purity": "18K",
+    "gross": 7.768,
+    "non": 0.18,
+    "net": 7.588,
+    "gem": "Sapphire",
+    "qty": 9,
+    "ct": 0.9,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "White gold 18K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Sapphire",
+      "Garnet",
+      "Peridot"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Special occasion"
+    ],
+    "style": "Statement",
+    "stock": 4,
+    "photo": "SJ023",
+    "detail": "SJ023d",
+    "featured": false
+  },
+  {
+    "id": "SJ024",
+    "name": "Tara Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Moonlit Court",
+    "short": "Vintage-inspired pendant in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Moonlit Court interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 7.942,
+    "non": 0.06,
+    "net": 7.882,
+    "gem": "Emerald",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Emerald",
+      "Aquamarine",
+      "Opal"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Special occasion"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 5,
+    "photo": "SJ024",
+    "detail": "SJ024d",
+    "featured": false
+  },
+  {
+    "id": "SJ025",
+    "name": "Veda Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Deccan Rose",
+    "short": "Luxury pendant in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Deccan Rose interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 8.296,
+    "non": 0.12,
+    "net": 8.176,
+    "gem": "Diamond",
+    "qty": 6,
+    "ct": 0.6,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2040,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Topaz",
+      "Pearl"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Luxury",
+    "stock": 6,
+    "photo": "SJ025",
+    "detail": "SJ025d",
+    "featured": false
+  },
+  {
+    "id": "SJ026",
+    "name": "Nila Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Silk Road",
+    "short": "Traditional pendant in Rose gold 18K.",
+    "description": "A ruby motif anchors this Silk Road interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 8.65,
+    "non": 0.18,
+    "net": 8.47,
+    "gem": "Ruby",
+    "qty": 9,
+    "ct": 0.9,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Peridot",
+      "Citrine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Daily wear",
+      "Wedding",
+      "Special occasion"
+    ],
+    "style": "Traditional",
+    "stock": 2,
+    "photo": "SJ026",
+    "detail": "SJ026d",
+    "featured": false
+  },
+  {
+    "id": "SJ027",
+    "name": "Isha Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Jade Garden",
+    "short": "Contemporary pendant in Platinum 950.",
+    "description": "A sapphire motif anchors this Jade Garden interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Platinum 950",
+    "type": "Platinum",
+    "purity": "950",
+    "gross": 8.824,
+    "non": 0.06,
+    "net": 8.764,
+    "gem": "Sapphire",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Platinum 950",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Opal",
+      "Tourmaline"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Office wear",
+      "Engagement",
+      "Special occasion"
+    ],
+    "style": "Contemporary",
+    "stock": 3,
+    "photo": "SJ027",
+    "detail": "SJ027d",
+    "featured": false
+  },
+  {
+    "id": "SJ028",
+    "name": "Pari Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Dawn",
+    "short": "Minimalist pendant in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Dawn interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 9.178,
+    "non": 0.12,
+    "net": 9.058,
+    "gem": "Emerald",
+    "qty": 6,
+    "ct": 0.6,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2070,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Pearl",
+      "Tanzanite"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Special occasion",
+      "Anniversary"
+    ],
+    "style": "Minimalist",
+    "stock": 4,
+    "photo": "SJ028",
+    "detail": "SJ028d",
+    "featured": false
+  },
+  {
+    "id": "SJ029",
+    "name": "Meera Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Lotus Lake",
+    "short": "Statement pendant in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Lotus Lake interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 9.532,
+    "non": 0.18,
+    "net": 9.352,
+    "gem": "Diamond",
+    "qty": 9,
+    "ct": 0.9,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Silver 925",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Citrine",
+      "Lab-grown-diamond"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday",
+      "Special occasion"
+    ],
+    "style": "Statement",
+    "stock": 5,
+    "photo": "SJ029",
+    "detail": "SJ029d",
+    "featured": false
+  },
+  {
+    "id": "SJ030",
+    "name": "Avni Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Monsoon",
+    "short": "Vintage-inspired pendant in Rose gold 18K.",
+    "description": "A ruby motif anchors this Monsoon interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 9.706,
+    "non": 0.06,
+    "net": 9.646,
+    "gem": "Ruby",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Silver 925",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Tourmaline",
+      "Amethyst"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 6,
+    "photo": "SJ030",
+    "detail": "SJ030d",
+    "featured": false
+  },
+  {
+    "id": "SJ031",
+    "name": "Jiya Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Sun Temple",
+    "short": "Luxury pendant in Silver 925.",
+    "description": "A sapphire motif anchors this Sun Temple interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Silver 925",
+    "type": "Silver",
+    "purity": "925",
+    "gross": 10.06,
+    "non": 0.12,
+    "net": 9.94,
+    "gem": "Sapphire",
+    "qty": 6,
+    "ct": 0.6,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2100,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Silver 925",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Tanzanite",
+      "Garnet"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Special occasion"
+    ],
+    "style": "Luxury",
+    "stock": 2,
+    "photo": "SJ031",
+    "detail": "SJ031d",
+    "featured": false
+  },
+  {
+    "id": "SJ032",
+    "name": "Indu Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Nocturne",
+    "short": "Traditional pendant in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Nocturne interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 10.414,
+    "non": 0.18,
+    "net": 10.234,
+    "gem": "Emerald",
+    "qty": 9,
+    "ct": 0.9,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Silver 925",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Lab-grown-diamond",
+      "Aquamarine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Special occasion"
+    ],
+    "style": "Traditional",
+    "stock": 3,
+    "photo": "SJ032",
+    "detail": "SJ032d",
+    "featured": false
+  },
+  {
+    "id": "SJ033",
+    "name": "Ruhi Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Petal",
+    "short": "Contemporary pendant in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Petal interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 10.588,
+    "non": 0.06,
+    "net": 10.528,
+    "gem": "Diamond",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Diamond",
+      "Amethyst",
+      "Topaz"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Contemporary",
+    "stock": 4,
+    "photo": "SJ033",
+    "detail": "SJ033d",
+    "featured": false
+  },
+  {
+    "id": "SJ034",
+    "name": "Kavya Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "River Song",
+    "short": "Minimalist pendant in Rose gold 18K.",
+    "description": "A ruby motif anchors this River Song interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 10.942,
+    "non": 0.12,
+    "net": 10.822,
+    "gem": "Ruby",
+    "qty": 6,
+    "ct": 0.6,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2130,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Ruby",
+      "Garnet",
+      "Peridot"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Daily wear",
+      "Wedding",
+      "Special occasion"
+    ],
+    "style": "Minimalist",
+    "stock": 5,
+    "photo": "SJ034",
+    "detail": "SJ034d",
+    "featured": false
+  },
+  {
+    "id": "SJ035",
+    "name": "Rhea Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Heirloom",
+    "short": "Statement pendant in White gold 18K.",
+    "description": "A sapphire motif anchors this Heirloom interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "White gold 18K",
+    "type": "White gold",
+    "purity": "18K",
+    "gross": 11.296,
+    "non": 0.18,
+    "net": 11.116,
+    "gem": "Sapphire",
+    "qty": 9,
+    "ct": 0.9,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "White gold 18K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Sapphire",
+      "Aquamarine",
+      "Opal"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Office wear",
+      "Engagement",
+      "Special occasion"
+    ],
+    "style": "Statement",
+    "stock": 6,
+    "photo": "SJ035",
+    "detail": "SJ035d",
+    "featured": false
+  },
+  {
+    "id": "SJ036",
+    "name": "Sona Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Moonlit Court",
+    "short": "Vintage-inspired pendant in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Moonlit Court interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 11.47,
+    "non": 0.06,
+    "net": 11.41,
+    "gem": "Emerald",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Emerald",
+      "Topaz",
+      "Pearl"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Special occasion",
+      "Anniversary"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 2,
+    "photo": "SJ036",
+    "detail": "SJ036d",
+    "featured": false
+  },
+  {
+    "id": "SJ037",
+    "name": "Asha Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Deccan Rose",
+    "short": "Luxury pendant in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Deccan Rose interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 11.824,
+    "non": 0.12,
+    "net": 11.704,
+    "gem": "Diamond",
+    "qty": 6,
+    "ct": 0.6,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2160,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Peridot",
+      "Citrine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday",
+      "Special occasion"
+    ],
+    "style": "Luxury",
+    "stock": 3,
+    "photo": "SJ037",
+    "detail": "SJ037d",
+    "featured": false
+  },
+  {
+    "id": "SJ038",
+    "name": "Anvi Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Silk Road",
+    "short": "Traditional pendant in Rose gold 18K.",
+    "description": "A ruby motif anchors this Silk Road interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 12.178,
+    "non": 0.18,
+    "net": 11.998,
+    "gem": "Ruby",
+    "qty": 9,
+    "ct": 0.9,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Opal",
+      "Tourmaline"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Traditional",
+    "stock": 4,
+    "photo": "SJ038",
+    "detail": "SJ038d",
+    "featured": false
+  },
+  {
+    "id": "SJ039",
+    "name": "Diya Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Jade Garden",
+    "short": "Contemporary pendant in Platinum 950.",
+    "description": "A sapphire motif anchors this Jade Garden interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Platinum 950",
+    "type": "Platinum",
+    "purity": "950",
+    "gross": 12.352,
+    "non": 0.06,
+    "net": 12.292,
+    "gem": "Sapphire",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Platinum 950",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Pearl",
+      "Tanzanite"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Special occasion"
+    ],
+    "style": "Contemporary",
+    "stock": 5,
+    "photo": "SJ039",
+    "detail": "SJ039d",
+    "featured": false
+  },
+  {
+    "id": "SJ040",
+    "name": "Ira Pendant",
+    "category": "Necklaces",
+    "tags": [
+      "Pendant",
+      "Chains"
+    ],
+    "collection": "Dawn",
+    "short": "Minimalist pendant in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Dawn interpretation of the pendant. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 12.706,
+    "non": 0.12,
+    "net": 12.586,
+    "gem": "Emerald",
+    "qty": 6,
+    "ct": 0.6,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2190,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Citrine",
+      "Lab-grown-diamond"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Special occasion"
+    ],
+    "style": "Minimalist",
+    "stock": 6,
+    "photo": "SJ040",
+    "detail": "SJ040d",
+    "featured": false
+  },
+  {
+    "id": "SJ041",
+    "name": "Aara Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Monsoon",
+    "short": "Minimalist drops in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Monsoon interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 4.04,
+    "non": 0.04,
+    "net": 4.0,
+    "gem": "Diamond",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Diamond",
+      "Lab-grown-diamond",
+      "Aquamarine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday",
+      "Special occasion"
+    ],
+    "style": "Minimalist",
+    "stock": 2,
+    "photo": "SJ041",
+    "detail": "SJ041d",
+    "featured": true
+  },
+  {
+    "id": "SJ042",
+    "name": "Noor Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Sun Temple",
+    "short": "Statement drops in Rose gold 18K.",
+    "description": "A ruby motif anchors this Sun Temple interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 4.248,
+    "non": 0.08,
+    "net": 4.168,
+    "gem": "Ruby",
+    "qty": 4,
+    "ct": 0.4,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Ruby",
+      "Amethyst",
+      "Topaz"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Statement",
+    "stock": 3,
+    "photo": "SJ042",
+    "detail": "SJ042d",
+    "featured": false
+  },
+  {
+    "id": "SJ043",
+    "name": "Leela Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Nocturne",
+    "short": "Vintage-inspired drops in White gold 18K.",
+    "description": "A sapphire motif anchors this Nocturne interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "White gold 18K",
+    "type": "White gold",
+    "purity": "18K",
+    "gross": 4.456,
+    "non": 0.12,
+    "net": 4.336,
+    "gem": "Sapphire",
+    "qty": 6,
+    "ct": 0.6,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2220,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "White gold 18K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Sapphire",
+      "Garnet",
+      "Peridot"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Special occasion"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 4,
+    "photo": "SJ043",
+    "detail": "SJ043d",
+    "featured": false
+  },
+  {
+    "id": "SJ044",
+    "name": "Tara Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Petal",
+    "short": "Luxury drops in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Petal interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 4.544,
+    "non": 0.04,
+    "net": 4.504,
+    "gem": "Emerald",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Emerald",
+      "Aquamarine",
+      "Opal"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Special occasion"
+    ],
+    "style": "Luxury",
+    "stock": 5,
+    "photo": "SJ044",
+    "detail": "SJ044d",
+    "featured": false
+  },
+  {
+    "id": "SJ045",
+    "name": "Veda Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "River Song",
+    "short": "Traditional drops in Yellow gold 18K.",
+    "description": "A diamond motif anchors this River Song interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 4.752,
+    "non": 0.08,
+    "net": 4.672,
+    "gem": "Diamond",
+    "qty": 4,
+    "ct": 0.4,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Topaz",
+      "Pearl"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Traditional",
+    "stock": 6,
+    "photo": "SJ045",
+    "detail": "SJ045d",
+    "featured": false
+  },
+  {
+    "id": "SJ046",
+    "name": "Nila Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Heirloom",
+    "short": "Contemporary drops in Rose gold 18K.",
+    "description": "A ruby motif anchors this Heirloom interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 4.96,
+    "non": 0.12,
+    "net": 4.84,
+    "gem": "Ruby",
+    "qty": 6,
+    "ct": 0.6,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2250,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Peridot",
+      "Citrine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Daily wear",
+      "Wedding",
+      "Special occasion"
+    ],
+    "style": "Contemporary",
+    "stock": 2,
+    "photo": "SJ046",
+    "detail": "SJ046d",
+    "featured": false
+  },
+  {
+    "id": "SJ047",
+    "name": "Isha Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Moonlit Court",
+    "short": "Minimalist drops in Platinum 950.",
+    "description": "A sapphire motif anchors this Moonlit Court interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Platinum 950",
+    "type": "Platinum",
+    "purity": "950",
+    "gross": 5.048,
+    "non": 0.04,
+    "net": 5.008,
+    "gem": "Sapphire",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Platinum 950",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Opal",
+      "Tourmaline"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Office wear",
+      "Engagement",
+      "Special occasion"
+    ],
+    "style": "Minimalist",
+    "stock": 3,
+    "photo": "SJ047",
+    "detail": "SJ047d",
+    "featured": false
+  },
+  {
+    "id": "SJ048",
+    "name": "Pari Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Deccan Rose",
+    "short": "Statement drops in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Deccan Rose interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 5.256,
+    "non": 0.08,
+    "net": 5.176,
+    "gem": "Emerald",
+    "qty": 4,
+    "ct": 0.4,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Pearl",
+      "Tanzanite"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Special occasion",
+      "Anniversary"
+    ],
+    "style": "Statement",
+    "stock": 4,
+    "photo": "SJ048",
+    "detail": "SJ048d",
+    "featured": false
+  },
+  {
+    "id": "SJ049",
+    "name": "Meera Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Silk Road",
+    "short": "Vintage-inspired drops in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Silk Road interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 5.464,
+    "non": 0.12,
+    "net": 5.344,
+    "gem": "Diamond",
+    "qty": 6,
+    "ct": 0.6,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2280,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Silver 925",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Citrine",
+      "Lab-grown-diamond"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday",
+      "Special occasion"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 5,
+    "photo": "SJ049",
+    "detail": "SJ049d",
+    "featured": false
+  },
+  {
+    "id": "SJ050",
+    "name": "Avni Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Jade Garden",
+    "short": "Luxury drops in Rose gold 18K.",
+    "description": "A ruby motif anchors this Jade Garden interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 5.552,
+    "non": 0.04,
+    "net": 5.512,
+    "gem": "Ruby",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Silver 925",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Tourmaline",
+      "Amethyst"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Luxury",
+    "stock": 6,
+    "photo": "SJ050",
+    "detail": "SJ050d",
+    "featured": false
+  },
+  {
+    "id": "SJ051",
+    "name": "Jiya Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Dawn",
+    "short": "Traditional drops in Silver 925.",
+    "description": "A sapphire motif anchors this Dawn interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Silver 925",
+    "type": "Silver",
+    "purity": "925",
+    "gross": 5.76,
+    "non": 0.08,
+    "net": 5.68,
+    "gem": "Sapphire",
+    "qty": 4,
+    "ct": 0.4,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Silver 925",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Tanzanite",
+      "Garnet"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Special occasion"
+    ],
+    "style": "Traditional",
+    "stock": 2,
+    "photo": "SJ051",
+    "detail": "SJ051d",
+    "featured": false
+  },
+  {
+    "id": "SJ052",
+    "name": "Indu Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Lotus Lake",
+    "short": "Contemporary drops in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Lotus Lake interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 5.968,
+    "non": 0.12,
+    "net": 5.848,
+    "gem": "Emerald",
+    "qty": 6,
+    "ct": 0.6,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2310,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Silver 925",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Lab-grown-diamond",
+      "Aquamarine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Special occasion"
+    ],
+    "style": "Contemporary",
+    "stock": 3,
+    "photo": "SJ052",
+    "detail": "SJ052d",
+    "featured": false
+  },
+  {
+    "id": "SJ053",
+    "name": "Ruhi Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Monsoon",
+    "short": "Minimalist drops in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Monsoon interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 6.056,
+    "non": 0.04,
+    "net": 6.016,
+    "gem": "Diamond",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Diamond",
+      "Amethyst",
+      "Topaz"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Minimalist",
+    "stock": 4,
+    "photo": "SJ053",
+    "detail": "SJ053d",
+    "featured": false
+  },
+  {
+    "id": "SJ054",
+    "name": "Kavya Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Sun Temple",
+    "short": "Statement drops in Rose gold 18K.",
+    "description": "A ruby motif anchors this Sun Temple interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 6.264,
+    "non": 0.08,
+    "net": 6.184,
+    "gem": "Ruby",
+    "qty": 4,
+    "ct": 0.4,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Ruby",
+      "Garnet",
+      "Peridot"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Daily wear",
+      "Wedding",
+      "Special occasion"
+    ],
+    "style": "Statement",
+    "stock": 5,
+    "photo": "SJ054",
+    "detail": "SJ054d",
+    "featured": false
+  },
+  {
+    "id": "SJ055",
+    "name": "Rhea Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Nocturne",
+    "short": "Vintage-inspired drops in White gold 18K.",
+    "description": "A sapphire motif anchors this Nocturne interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "White gold 18K",
+    "type": "White gold",
+    "purity": "18K",
+    "gross": 6.472,
+    "non": 0.12,
+    "net": 6.352,
+    "gem": "Sapphire",
+    "qty": 6,
+    "ct": 0.6,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2340,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "White gold 18K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Sapphire",
+      "Aquamarine",
+      "Opal"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Office wear",
+      "Engagement",
+      "Special occasion"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 6,
+    "photo": "SJ055",
+    "detail": "SJ055d",
+    "featured": false
+  },
+  {
+    "id": "SJ056",
+    "name": "Sona Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Petal",
+    "short": "Luxury drops in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Petal interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 6.56,
+    "non": 0.04,
+    "net": 6.52,
+    "gem": "Emerald",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Emerald",
+      "Topaz",
+      "Pearl"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Special occasion",
+      "Anniversary"
+    ],
+    "style": "Luxury",
+    "stock": 2,
+    "photo": "SJ056",
+    "detail": "SJ056d",
+    "featured": false
+  },
+  {
+    "id": "SJ057",
+    "name": "Asha Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "River Song",
+    "short": "Traditional drops in Yellow gold 18K.",
+    "description": "A diamond motif anchors this River Song interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 6.768,
+    "non": 0.08,
+    "net": 6.688,
+    "gem": "Diamond",
+    "qty": 4,
+    "ct": 0.4,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Peridot",
+      "Citrine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday",
+      "Special occasion"
+    ],
+    "style": "Traditional",
+    "stock": 3,
+    "photo": "SJ057",
+    "detail": "SJ057d",
+    "featured": false
+  },
+  {
+    "id": "SJ058",
+    "name": "Anvi Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Heirloom",
+    "short": "Contemporary drops in Rose gold 18K.",
+    "description": "A ruby motif anchors this Heirloom interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 6.976,
+    "non": 0.12,
+    "net": 6.856,
+    "gem": "Ruby",
+    "qty": 6,
+    "ct": 0.6,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2370,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Opal",
+      "Tourmaline"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Contemporary",
+    "stock": 4,
+    "photo": "SJ058",
+    "detail": "SJ058d",
+    "featured": false
+  },
+  {
+    "id": "SJ059",
+    "name": "Diya Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Moonlit Court",
+    "short": "Minimalist drops in Platinum 950.",
+    "description": "A sapphire motif anchors this Moonlit Court interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Platinum 950",
+    "type": "Platinum",
+    "purity": "950",
+    "gross": 7.064,
+    "non": 0.04,
+    "net": 7.024,
+    "gem": "Sapphire",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Platinum 950",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Pearl",
+      "Tanzanite"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Special occasion"
+    ],
+    "style": "Minimalist",
+    "stock": 5,
+    "photo": "SJ059",
+    "detail": "SJ059d",
+    "featured": false
+  },
+  {
+    "id": "SJ060",
+    "name": "Ira Drops",
+    "category": "Earrings",
+    "tags": [
+      "Drops",
+      "Pairs"
+    ],
+    "collection": "Deccan Rose",
+    "short": "Statement drops in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Deccan Rose interpretation of the drops. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 7.272,
+    "non": 0.08,
+    "net": 7.192,
+    "gem": "Emerald",
+    "qty": 4,
+    "ct": 0.4,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "One size"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Citrine",
+      "Lab-grown-diamond"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": false,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Special occasion"
+    ],
+    "style": "Statement",
+    "stock": 6,
+    "photo": "SJ060",
+    "detail": "SJ060d",
+    "featured": false
+  },
+  {
+    "id": "SJ061",
+    "name": "Aara Bangle",
+    "category": "Bangles",
+    "tags": [
+      "Bangle",
+      "Wristwear"
+    ],
+    "collection": "Jade Garden",
+    "short": "Statement bangle in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Jade Garden interpretation of the bangle. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 16.1,
+    "non": 0.1,
+    "net": 16.0,
+    "gem": "Diamond",
+    "qty": 5,
+    "ct": 0.5,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2400,
+    "sizes": [
+      "56",
+      "60",
+      "64"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Diamond",
+      "Lab-grown-diamond",
+      "Aquamarine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday",
+      "Special occasion"
+    ],
+    "style": "Statement",
+    "stock": 2,
+    "photo": "SJ061",
+    "detail": "SJ061d",
+    "featured": true
+  },
+  {
+    "id": "SJ062",
+    "name": "Noor Bangle",
+    "category": "Bangles",
+    "tags": [
+      "Bangle",
+      "Wristwear"
+    ],
+    "collection": "Dawn",
+    "short": "Vintage-inspired bangle in Rose gold 18K.",
+    "description": "A ruby motif anchors this Dawn interpretation of the bangle. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 16.872,
+    "non": 0.2,
+    "net": 16.672,
+    "gem": "Ruby",
+    "qty": 10,
+    "ct": 1.0,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "56",
+      "60",
+      "64"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Ruby",
+      "Amethyst",
+      "Topaz"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 3,
+    "photo": "SJ062",
+    "detail": "SJ062d",
+    "featured": false
+  },
+  {
+    "id": "SJ063",
+    "name": "Leela Bangle",
+    "category": "Bangles",
+    "tags": [
+      "Bangle",
+      "Wristwear"
+    ],
+    "collection": "Lotus Lake",
+    "short": "Luxury bangle in White gold 18K.",
+    "description": "A sapphire motif anchors this Lotus Lake interpretation of the bangle. Explore a softer satin surface or a bright polish.",
+    "metal": "White gold 18K",
+    "type": "White gold",
+    "purity": "18K",
+    "gross": 17.644,
+    "non": 0.3,
+    "net": 17.344,
+    "gem": "Sapphire",
+    "qty": 15,
+    "ct": 1.5,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "56",
+      "60",
+      "64"
+    ],
+    "metals": [
+      "White gold 18K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Sapphire",
+      "Garnet",
+      "Peridot"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Special occasion"
+    ],
+    "style": "Luxury",
+    "stock": 4,
+    "photo": "SJ063",
+    "detail": "SJ063d",
+    "featured": false
+  },
+  {
+    "id": "SJ064",
+    "name": "Tara Bangle",
+    "category": "Bangles",
+    "tags": [
+      "Bangle",
+      "Wristwear"
+    ],
+    "collection": "Monsoon",
+    "short": "Traditional bangle in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Monsoon interpretation of the bangle. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 18.116,
+    "non": 0.1,
+    "net": 18.016,
+    "gem": "Emerald",
+    "qty": 5,
+    "ct": 0.5,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2430,
+    "sizes": [
+      "56",
+      "60",
+      "64"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Emerald",
+      "Aquamarine",
+      "Opal"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Special occasion"
+    ],
+    "style": "Traditional",
+    "stock": 5,
+    "photo": "SJ064",
+    "detail": "SJ064d",
+    "featured": false
+  },
+  {
+    "id": "SJ065",
+    "name": "Veda Bangle",
+    "category": "Bangles",
+    "tags": [
+      "Bangle",
+      "Wristwear"
+    ],
+    "collection": "Sun Temple",
+    "short": "Contemporary bangle in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Sun Temple interpretation of the bangle. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 18.888,
+    "non": 0.2,
+    "net": 18.688,
+    "gem": "Diamond",
+    "qty": 10,
+    "ct": 1.0,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "56",
+      "60",
+      "64"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Topaz",
+      "Pearl"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Contemporary",
+    "stock": 6,
+    "photo": "SJ065",
+    "detail": "SJ065d",
+    "featured": false
+  },
+  {
+    "id": "SJ066",
+    "name": "Nila Bangle",
+    "category": "Bangles",
+    "tags": [
+      "Bangle",
+      "Wristwear"
+    ],
+    "collection": "Nocturne",
+    "short": "Minimalist bangle in Rose gold 18K.",
+    "description": "A ruby motif anchors this Nocturne interpretation of the bangle. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 19.66,
+    "non": 0.3,
+    "net": 19.36,
+    "gem": "Ruby",
+    "qty": 15,
+    "ct": 1.5,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "56",
+      "60",
+      "64"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Peridot",
+      "Citrine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Daily wear",
+      "Wedding",
+      "Special occasion"
+    ],
+    "style": "Minimalist",
+    "stock": 2,
+    "photo": "SJ066",
+    "detail": "SJ066d",
+    "featured": false
+  },
+  {
+    "id": "SJ067",
+    "name": "Isha Bangle",
+    "category": "Bangles",
+    "tags": [
+      "Bangle",
+      "Wristwear"
+    ],
+    "collection": "Petal",
+    "short": "Statement bangle in Platinum 950.",
+    "description": "A sapphire motif anchors this Petal interpretation of the bangle. Explore a softer satin surface or a bright polish.",
+    "metal": "Platinum 950",
+    "type": "Platinum",
+    "purity": "950",
+    "gross": 20.132,
+    "non": 0.1,
+    "net": 20.032,
+    "gem": "Sapphire",
+    "qty": 5,
+    "ct": 0.5,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2460,
+    "sizes": [
+      "56",
+      "60",
+      "64"
+    ],
+    "metals": [
+      "Platinum 950",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Opal",
+      "Tourmaline"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Office wear",
+      "Engagement",
+      "Special occasion"
+    ],
+    "style": "Statement",
+    "stock": 3,
+    "photo": "SJ067",
+    "detail": "SJ067d",
+    "featured": false
+  },
+  {
+    "id": "SJ068",
+    "name": "Pari Bangle",
+    "category": "Bangles",
+    "tags": [
+      "Bangle",
+      "Wristwear"
+    ],
+    "collection": "River Song",
+    "short": "Vintage-inspired bangle in Yellow gold 22K.",
+    "description": "A emerald motif anchors this River Song interpretation of the bangle. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 20.904,
+    "non": 0.2,
+    "net": 20.704,
+    "gem": "Emerald",
+    "qty": 10,
+    "ct": 1.0,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "56",
+      "60",
+      "64"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Pearl",
+      "Tanzanite"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Special occasion",
+      "Anniversary"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 4,
+    "photo": "SJ068",
+    "detail": "SJ068d",
+    "featured": false
+  },
+  {
+    "id": "SJ069",
+    "name": "Meera Bangle",
+    "category": "Bangles",
+    "tags": [
+      "Bangle",
+      "Wristwear"
+    ],
+    "collection": "Heirloom",
+    "short": "Luxury bangle in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Heirloom interpretation of the bangle. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 21.676,
+    "non": 0.3,
+    "net": 21.376,
+    "gem": "Diamond",
+    "qty": 15,
+    "ct": 1.5,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "56",
+      "60",
+      "64"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Silver 925",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Citrine",
+      "Lab-grown-diamond"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday",
+      "Special occasion"
+    ],
+    "style": "Luxury",
+    "stock": 5,
+    "photo": "SJ069",
+    "detail": "SJ069d",
+    "featured": false
+  },
+  {
+    "id": "SJ070",
+    "name": "Avni Bangle",
+    "category": "Bangles",
+    "tags": [
+      "Bangle",
+      "Wristwear"
+    ],
+    "collection": "Moonlit Court",
+    "short": "Traditional bangle in Rose gold 18K.",
+    "description": "A ruby motif anchors this Moonlit Court interpretation of the bangle. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 22.148,
+    "non": 0.1,
+    "net": 22.048,
+    "gem": "Ruby",
+    "qty": 5,
+    "ct": 0.5,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2490,
+    "sizes": [
+      "56",
+      "60",
+      "64"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Silver 925",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Tourmaline",
+      "Amethyst"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Traditional",
+    "stock": 6,
+    "photo": "SJ070",
+    "detail": "SJ070d",
+    "featured": false
+  },
+  {
+    "id": "SJ071",
+    "name": "Jiya Bracelet",
+    "category": "Bangles",
+    "tags": [
+      "Bracelet",
+      "Wristwear"
+    ],
+    "collection": "Deccan Rose",
+    "short": "Contemporary bracelet in Silver 925.",
+    "description": "A sapphire motif anchors this Deccan Rose interpretation of the bracelet. Explore a softer satin surface or a bright polish.",
+    "metal": "Silver 925",
+    "type": "Silver",
+    "purity": "925",
+    "gross": 22.92,
+    "non": 0.2,
+    "net": 22.72,
+    "gem": "Sapphire",
+    "qty": 10,
+    "ct": 1.0,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "16",
+      "18",
+      "20"
+    ],
+    "metals": [
+      "Silver 925",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Tanzanite",
+      "Garnet"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Special occasion"
+    ],
+    "style": "Contemporary",
+    "stock": 2,
+    "photo": "SJ071",
+    "detail": "SJ071d",
+    "featured": false
+  },
+  {
+    "id": "SJ072",
+    "name": "Indu Bracelet",
+    "category": "Bangles",
+    "tags": [
+      "Bracelet",
+      "Wristwear"
+    ],
+    "collection": "Silk Road",
+    "short": "Minimalist bracelet in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Silk Road interpretation of the bracelet. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 23.692,
+    "non": 0.3,
+    "net": 23.392,
+    "gem": "Emerald",
+    "qty": 15,
+    "ct": 1.5,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "16",
+      "18",
+      "20"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Silver 925",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Lab-grown-diamond",
+      "Aquamarine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Special occasion"
+    ],
+    "style": "Minimalist",
+    "stock": 3,
+    "photo": "SJ072",
+    "detail": "SJ072d",
+    "featured": false
+  },
+  {
+    "id": "SJ073",
+    "name": "Ruhi Bracelet",
+    "category": "Bangles",
+    "tags": [
+      "Bracelet",
+      "Wristwear"
+    ],
+    "collection": "Jade Garden",
+    "short": "Statement bracelet in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Jade Garden interpretation of the bracelet. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 24.164,
+    "non": 0.1,
+    "net": 24.064,
+    "gem": "Diamond",
+    "qty": 5,
+    "ct": 0.5,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2520,
+    "sizes": [
+      "16",
+      "18",
+      "20"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Diamond",
+      "Amethyst",
+      "Topaz"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Statement",
+    "stock": 4,
+    "photo": "SJ073",
+    "detail": "SJ073d",
+    "featured": false
+  },
+  {
+    "id": "SJ074",
+    "name": "Kavya Bracelet",
+    "category": "Bangles",
+    "tags": [
+      "Bracelet",
+      "Wristwear"
+    ],
+    "collection": "Dawn",
+    "short": "Vintage-inspired bracelet in Rose gold 18K.",
+    "description": "A ruby motif anchors this Dawn interpretation of the bracelet. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 24.936,
+    "non": 0.2,
+    "net": 24.736,
+    "gem": "Ruby",
+    "qty": 10,
+    "ct": 1.0,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "16",
+      "18",
+      "20"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Ruby",
+      "Garnet",
+      "Peridot"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Daily wear",
+      "Wedding",
+      "Special occasion"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 5,
+    "photo": "SJ074",
+    "detail": "SJ074d",
+    "featured": false
+  },
+  {
+    "id": "SJ075",
+    "name": "Rhea Bracelet",
+    "category": "Bangles",
+    "tags": [
+      "Bracelet",
+      "Wristwear"
+    ],
+    "collection": "Lotus Lake",
+    "short": "Luxury bracelet in White gold 18K.",
+    "description": "A sapphire motif anchors this Lotus Lake interpretation of the bracelet. Explore a softer satin surface or a bright polish.",
+    "metal": "White gold 18K",
+    "type": "White gold",
+    "purity": "18K",
+    "gross": 25.708,
+    "non": 0.3,
+    "net": 25.408,
+    "gem": "Sapphire",
+    "qty": 15,
+    "ct": 1.5,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "16",
+      "18",
+      "20"
+    ],
+    "metals": [
+      "White gold 18K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Sapphire",
+      "Aquamarine",
+      "Opal"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Office wear",
+      "Engagement",
+      "Special occasion"
+    ],
+    "style": "Luxury",
+    "stock": 6,
+    "photo": "SJ075",
+    "detail": "SJ075d",
+    "featured": false
+  },
+  {
+    "id": "SJ076",
+    "name": "Sona Bracelet",
+    "category": "Bangles",
+    "tags": [
+      "Bracelet",
+      "Wristwear"
+    ],
+    "collection": "Monsoon",
+    "short": "Traditional bracelet in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Monsoon interpretation of the bracelet. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 26.18,
+    "non": 0.1,
+    "net": 26.08,
+    "gem": "Emerald",
+    "qty": 5,
+    "ct": 0.5,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2550,
+    "sizes": [
+      "16",
+      "18",
+      "20"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Emerald",
+      "Topaz",
+      "Pearl"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Special occasion",
+      "Anniversary"
+    ],
+    "style": "Traditional",
+    "stock": 2,
+    "photo": "SJ076",
+    "detail": "SJ076d",
+    "featured": false
+  },
+  {
+    "id": "SJ077",
+    "name": "Asha Bracelet",
+    "category": "Bangles",
+    "tags": [
+      "Bracelet",
+      "Wristwear"
+    ],
+    "collection": "Sun Temple",
+    "short": "Contemporary bracelet in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Sun Temple interpretation of the bracelet. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 26.952,
+    "non": 0.2,
+    "net": 26.752,
+    "gem": "Diamond",
+    "qty": 10,
+    "ct": 1.0,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "16",
+      "18",
+      "20"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Peridot",
+      "Citrine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday",
+      "Special occasion"
+    ],
+    "style": "Contemporary",
+    "stock": 3,
+    "photo": "SJ077",
+    "detail": "SJ077d",
+    "featured": false
+  },
+  {
+    "id": "SJ078",
+    "name": "Anvi Bracelet",
+    "category": "Bangles",
+    "tags": [
+      "Bracelet",
+      "Wristwear"
+    ],
+    "collection": "Nocturne",
+    "short": "Minimalist bracelet in Rose gold 18K.",
+    "description": "A ruby motif anchors this Nocturne interpretation of the bracelet. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 27.724,
+    "non": 0.3,
+    "net": 27.424,
+    "gem": "Ruby",
+    "qty": 15,
+    "ct": 1.5,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "16",
+      "18",
+      "20"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Opal",
+      "Tourmaline"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Minimalist",
+    "stock": 4,
+    "photo": "SJ078",
+    "detail": "SJ078d",
+    "featured": false
+  },
+  {
+    "id": "SJ079",
+    "name": "Diya Bracelet",
+    "category": "Bangles",
+    "tags": [
+      "Bracelet",
+      "Wristwear"
+    ],
+    "collection": "Petal",
+    "short": "Statement bracelet in Platinum 950.",
+    "description": "A sapphire motif anchors this Petal interpretation of the bracelet. Explore a softer satin surface or a bright polish.",
+    "metal": "Platinum 950",
+    "type": "Platinum",
+    "purity": "950",
+    "gross": 28.196,
+    "non": 0.1,
+    "net": 28.096,
+    "gem": "Sapphire",
+    "qty": 5,
+    "ct": 0.5,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2580,
+    "sizes": [
+      "16",
+      "18",
+      "20"
+    ],
+    "metals": [
+      "Platinum 950",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Pearl",
+      "Tanzanite"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Special occasion"
+    ],
+    "style": "Statement",
+    "stock": 5,
+    "photo": "SJ079",
+    "detail": "SJ079d",
+    "featured": false
+  },
+  {
+    "id": "SJ080",
+    "name": "Ira Bracelet",
+    "category": "Bangles",
+    "tags": [
+      "Bracelet",
+      "Wristwear"
+    ],
+    "collection": "River Song",
+    "short": "Vintage-inspired bracelet in Yellow gold 22K.",
+    "description": "A emerald motif anchors this River Song interpretation of the bracelet. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 28.968,
+    "non": 0.2,
+    "net": 28.768,
+    "gem": "Emerald",
+    "qty": 10,
+    "ct": 1.0,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "16",
+      "18",
+      "20"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Citrine",
+      "Lab-grown-diamond"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Special occasion"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 6,
+    "photo": "SJ080",
+    "detail": "SJ080d",
+    "featured": false
+  },
+  {
+    "id": "SJ081",
+    "name": "Aara Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Moonlit Court",
+    "short": "Vintage-inspired bridal suite in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Moonlit Court interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 43.48,
+    "non": 0.48,
+    "net": 43.0,
+    "gem": "Diamond",
+    "qty": 24,
+    "ct": 2.4,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Diamond",
+      "Lab-grown-diamond",
+      "Aquamarine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 2,
+    "photo": "SJ081",
+    "detail": "SJ081d",
+    "featured": true
+  },
+  {
+    "id": "SJ082",
+    "name": "Noor Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Deccan Rose",
+    "short": "Luxury bridal suite in Rose gold 18K.",
+    "description": "A ruby motif anchors this Deccan Rose interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 45.766,
+    "non": 0.96,
+    "net": 44.806,
+    "gem": "Ruby",
+    "qty": 48,
+    "ct": 4.8,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2610,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Ruby",
+      "Amethyst",
+      "Topaz"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Wedding"
+    ],
+    "style": "Luxury",
+    "stock": 3,
+    "photo": "SJ082",
+    "detail": "SJ082d",
+    "featured": false
+  },
+  {
+    "id": "SJ083",
+    "name": "Leela Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Silk Road",
+    "short": "Traditional bridal suite in White gold 18K.",
+    "description": "A sapphire motif anchors this Silk Road interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "White gold 18K",
+    "type": "White gold",
+    "purity": "18K",
+    "gross": 48.052,
+    "non": 1.44,
+    "net": 46.612,
+    "gem": "Sapphire",
+    "qty": 72,
+    "ct": 7.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "White gold 18K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Sapphire",
+      "Garnet",
+      "Peridot"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Wedding"
+    ],
+    "style": "Traditional",
+    "stock": 4,
+    "photo": "SJ083",
+    "detail": "SJ083d",
+    "featured": false
+  },
+  {
+    "id": "SJ084",
+    "name": "Tara Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Jade Garden",
+    "short": "Contemporary bridal suite in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Jade Garden interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 48.898,
+    "non": 0.48,
+    "net": 48.418,
+    "gem": "Emerald",
+    "qty": 24,
+    "ct": 2.4,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Emerald",
+      "Aquamarine",
+      "Opal"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Wedding"
+    ],
+    "style": "Contemporary",
+    "stock": 5,
+    "photo": "SJ084",
+    "detail": "SJ084d",
+    "featured": false
+  },
+  {
+    "id": "SJ085",
+    "name": "Veda Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Dawn",
+    "short": "Minimalist bridal suite in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Dawn interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 51.184,
+    "non": 0.96,
+    "net": 50.224,
+    "gem": "Diamond",
+    "qty": 48,
+    "ct": 4.8,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2640,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Topaz",
+      "Pearl"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Festival",
+      "Special occasion",
+      "Wedding"
+    ],
+    "style": "Minimalist",
+    "stock": 6,
+    "photo": "SJ085",
+    "detail": "SJ085d",
+    "featured": false
+  },
+  {
+    "id": "SJ086",
+    "name": "Nila Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Lotus Lake",
+    "short": "Statement bridal suite in Rose gold 18K.",
+    "description": "A ruby motif anchors this Lotus Lake interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 53.47,
+    "non": 1.44,
+    "net": 52.03,
+    "gem": "Ruby",
+    "qty": 72,
+    "ct": 7.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Peridot",
+      "Citrine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Daily wear",
+      "Wedding"
+    ],
+    "style": "Statement",
+    "stock": 2,
+    "photo": "SJ086",
+    "detail": "SJ086d",
+    "featured": false
+  },
+  {
+    "id": "SJ087",
+    "name": "Isha Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Monsoon",
+    "short": "Vintage-inspired bridal suite in Platinum 950.",
+    "description": "A sapphire motif anchors this Monsoon interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Platinum 950",
+    "type": "Platinum",
+    "purity": "950",
+    "gross": 54.316,
+    "non": 0.48,
+    "net": 53.836,
+    "gem": "Sapphire",
+    "qty": 24,
+    "ct": 2.4,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Platinum 950",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Opal",
+      "Tourmaline"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Office wear",
+      "Engagement",
+      "Wedding"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 3,
+    "photo": "SJ087",
+    "detail": "SJ087d",
+    "featured": false
+  },
+  {
+    "id": "SJ088",
+    "name": "Pari Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Sun Temple",
+    "short": "Luxury bridal suite in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Sun Temple interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 56.602,
+    "non": 0.96,
+    "net": 55.642,
+    "gem": "Emerald",
+    "qty": 48,
+    "ct": 4.8,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2670,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Pearl",
+      "Tanzanite"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Special occasion",
+      "Anniversary",
+      "Wedding"
+    ],
+    "style": "Luxury",
+    "stock": 4,
+    "photo": "SJ088",
+    "detail": "SJ088d",
+    "featured": false
+  },
+  {
+    "id": "SJ089",
+    "name": "Meera Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Nocturne",
+    "short": "Traditional bridal suite in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Nocturne interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 58.888,
+    "non": 1.44,
+    "net": 57.448,
+    "gem": "Diamond",
+    "qty": 72,
+    "ct": 7.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Silver 925",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Citrine",
+      "Lab-grown-diamond"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday"
+    ],
+    "style": "Traditional",
+    "stock": 5,
+    "photo": "SJ089",
+    "detail": "SJ089d",
+    "featured": false
+  },
+  {
+    "id": "SJ090",
+    "name": "Avni Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Petal",
+    "short": "Contemporary bridal suite in Rose gold 18K.",
+    "description": "A ruby motif anchors this Petal interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 59.734,
+    "non": 0.48,
+    "net": 59.254,
+    "gem": "Ruby",
+    "qty": 24,
+    "ct": 2.4,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Silver 925",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Tourmaline",
+      "Amethyst"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Wedding"
+    ],
+    "style": "Contemporary",
+    "stock": 6,
+    "photo": "SJ090",
+    "detail": "SJ090d",
+    "featured": false
+  },
+  {
+    "id": "SJ091",
+    "name": "Jiya Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "River Song",
+    "short": "Minimalist bridal suite in Silver 925.",
+    "description": "A sapphire motif anchors this River Song interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Silver 925",
+    "type": "Silver",
+    "purity": "925",
+    "gross": 62.02,
+    "non": 0.96,
+    "net": 61.06,
+    "gem": "Sapphire",
+    "qty": 48,
+    "ct": 4.8,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2700,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Silver 925",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Tanzanite",
+      "Garnet"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Wedding"
+    ],
+    "style": "Minimalist",
+    "stock": 2,
+    "photo": "SJ091",
+    "detail": "SJ091d",
+    "featured": false
+  },
+  {
+    "id": "SJ092",
+    "name": "Indu Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Heirloom",
+    "short": "Statement bridal suite in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Heirloom interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 64.306,
+    "non": 1.44,
+    "net": 62.866,
+    "gem": "Emerald",
+    "qty": 72,
+    "ct": 7.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Silver 925",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Lab-grown-diamond",
+      "Aquamarine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Wedding"
+    ],
+    "style": "Statement",
+    "stock": 3,
+    "photo": "SJ092",
+    "detail": "SJ092d",
+    "featured": false
+  },
+  {
+    "id": "SJ093",
+    "name": "Ruhi Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Moonlit Court",
+    "short": "Vintage-inspired bridal suite in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Moonlit Court interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 65.152,
+    "non": 0.48,
+    "net": 64.672,
+    "gem": "Diamond",
+    "qty": 24,
+    "ct": 2.4,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Diamond",
+      "Amethyst",
+      "Topaz"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Festival",
+      "Special occasion",
+      "Wedding"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 4,
+    "photo": "SJ093",
+    "detail": "SJ093d",
+    "featured": false
+  },
+  {
+    "id": "SJ094",
+    "name": "Kavya Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Deccan Rose",
+    "short": "Luxury bridal suite in Rose gold 18K.",
+    "description": "A ruby motif anchors this Deccan Rose interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 67.438,
+    "non": 0.96,
+    "net": 66.478,
+    "gem": "Ruby",
+    "qty": 48,
+    "ct": 4.8,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2730,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Ruby",
+      "Garnet",
+      "Peridot"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Daily wear",
+      "Wedding"
+    ],
+    "style": "Luxury",
+    "stock": 5,
+    "photo": "SJ094",
+    "detail": "SJ094d",
+    "featured": false
+  },
+  {
+    "id": "SJ095",
+    "name": "Rhea Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Silk Road",
+    "short": "Traditional bridal suite in White gold 18K.",
+    "description": "A sapphire motif anchors this Silk Road interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "White gold 18K",
+    "type": "White gold",
+    "purity": "18K",
+    "gross": 69.724,
+    "non": 1.44,
+    "net": 68.284,
+    "gem": "Sapphire",
+    "qty": 72,
+    "ct": 7.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "White gold 18K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Sapphire",
+      "Aquamarine",
+      "Opal"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Office wear",
+      "Engagement",
+      "Wedding"
+    ],
+    "style": "Traditional",
+    "stock": 6,
+    "photo": "SJ095",
+    "detail": "SJ095d",
+    "featured": false
+  },
+  {
+    "id": "SJ096",
+    "name": "Sona Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Jade Garden",
+    "short": "Contemporary bridal suite in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Jade Garden interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 70.57,
+    "non": 0.48,
+    "net": 70.09,
+    "gem": "Emerald",
+    "qty": 24,
+    "ct": 2.4,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Emerald",
+      "Topaz",
+      "Pearl"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Special occasion",
+      "Anniversary",
+      "Wedding"
+    ],
+    "style": "Contemporary",
+    "stock": 2,
+    "photo": "SJ096",
+    "detail": "SJ096d",
+    "featured": false
+  },
+  {
+    "id": "SJ097",
+    "name": "Asha Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Dawn",
+    "short": "Minimalist bridal suite in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Dawn interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 72.856,
+    "non": 0.96,
+    "net": 71.896,
+    "gem": "Diamond",
+    "qty": 48,
+    "ct": 4.8,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2760,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Peridot",
+      "Citrine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday"
+    ],
+    "style": "Minimalist",
+    "stock": 3,
+    "photo": "SJ097",
+    "detail": "SJ097d",
+    "featured": false
+  },
+  {
+    "id": "SJ098",
+    "name": "Anvi Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Lotus Lake",
+    "short": "Statement bridal suite in Rose gold 18K.",
+    "description": "A ruby motif anchors this Lotus Lake interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 75.142,
+    "non": 1.44,
+    "net": 73.702,
+    "gem": "Ruby",
+    "qty": 72,
+    "ct": 7.2,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Opal",
+      "Tourmaline"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Wedding"
+    ],
+    "style": "Statement",
+    "stock": 4,
+    "photo": "SJ098",
+    "detail": "SJ098d",
+    "featured": false
+  },
+  {
+    "id": "SJ099",
+    "name": "Diya Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Monsoon",
+    "short": "Vintage-inspired bridal suite in Platinum 950.",
+    "description": "A sapphire motif anchors this Monsoon interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Platinum 950",
+    "type": "Platinum",
+    "purity": "950",
+    "gross": 75.988,
+    "non": 0.48,
+    "net": 75.508,
+    "gem": "Sapphire",
+    "qty": 24,
+    "ct": 2.4,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Platinum 950",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Pearl",
+      "Tanzanite"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Wedding"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 5,
+    "photo": "SJ099",
+    "detail": "SJ099d",
+    "featured": false
+  },
+  {
+    "id": "SJ100",
+    "name": "Ira Bridal suite",
+    "category": "Bridal",
+    "tags": [
+      "Bridal suite",
+      "Necklaces"
+    ],
+    "collection": "Sun Temple",
+    "short": "Luxury bridal suite in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Sun Temple interpretation of the bridal suite. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 78.274,
+    "non": 0.96,
+    "net": 77.314,
+    "gem": "Emerald",
+    "qty": 48,
+    "ct": 4.8,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2790,
+    "sizes": [
+      "40",
+      "45",
+      "50"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Citrine",
+      "Lab-grown-diamond"
+    ],
+    "shapes": [
+      "Oval",
+      "Round",
+      "Pear"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Wedding"
+    ],
+    "style": "Luxury",
+    "stock": 6,
+    "photo": "SJ100",
+    "detail": "SJ100d",
+    "featured": false
+  },
+  {
+    "id": "SJ101",
+    "name": "Aara Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Petal",
+    "short": "Luxury signet in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Petal interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 8.02,
+    "non": 0.02,
+    "net": 8.0,
+    "gem": "Diamond",
+    "qty": 1,
+    "ct": 0.1,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Diamond",
+      "Lab-grown-diamond",
+      "Aquamarine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday",
+      "Special occasion"
+    ],
+    "style": "Luxury",
+    "stock": 2,
+    "photo": "SJ101",
+    "detail": "SJ101d",
+    "featured": true
+  },
+  {
+    "id": "SJ102",
+    "name": "Noor Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "River Song",
+    "short": "Traditional signet in Rose gold 18K.",
+    "description": "A ruby motif anchors this River Song interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 8.376,
+    "non": 0.04,
+    "net": 8.336,
+    "gem": "Ruby",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Ruby",
+      "Amethyst",
+      "Topaz"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Traditional",
+    "stock": 3,
+    "photo": "SJ102",
+    "detail": "SJ102d",
+    "featured": false
+  },
+  {
+    "id": "SJ103",
+    "name": "Leela Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Heirloom",
+    "short": "Contemporary signet in White gold 18K.",
+    "description": "A sapphire motif anchors this Heirloom interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "White gold 18K",
+    "type": "White gold",
+    "purity": "18K",
+    "gross": 8.732,
+    "non": 0.06,
+    "net": 8.672,
+    "gem": "Sapphire",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2820,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "White gold 18K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Sapphire",
+      "Garnet",
+      "Peridot"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Special occasion"
+    ],
+    "style": "Contemporary",
+    "stock": 4,
+    "photo": "SJ103",
+    "detail": "SJ103d",
+    "featured": false
+  },
+  {
+    "id": "SJ104",
+    "name": "Tara Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Moonlit Court",
+    "short": "Minimalist signet in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Moonlit Court interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 9.028,
+    "non": 0.02,
+    "net": 9.008,
+    "gem": "Emerald",
+    "qty": 1,
+    "ct": 0.1,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Emerald",
+      "Aquamarine",
+      "Opal"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Special occasion"
+    ],
+    "style": "Minimalist",
+    "stock": 5,
+    "photo": "SJ104",
+    "detail": "SJ104d",
+    "featured": false
+  },
+  {
+    "id": "SJ105",
+    "name": "Veda Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Deccan Rose",
+    "short": "Statement signet in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Deccan Rose interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 9.384,
+    "non": 0.04,
+    "net": 9.344,
+    "gem": "Diamond",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Topaz",
+      "Pearl"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Statement",
+    "stock": 6,
+    "photo": "SJ105",
+    "detail": "SJ105d",
+    "featured": false
+  },
+  {
+    "id": "SJ106",
+    "name": "Nila Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Silk Road",
+    "short": "Vintage-inspired signet in Rose gold 18K.",
+    "description": "A ruby motif anchors this Silk Road interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 9.74,
+    "non": 0.06,
+    "net": 9.68,
+    "gem": "Ruby",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2850,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Peridot",
+      "Citrine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Daily wear",
+      "Wedding",
+      "Special occasion"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 2,
+    "photo": "SJ106",
+    "detail": "SJ106d",
+    "featured": false
+  },
+  {
+    "id": "SJ107",
+    "name": "Isha Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Jade Garden",
+    "short": "Luxury signet in Platinum 950.",
+    "description": "A sapphire motif anchors this Jade Garden interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Platinum 950",
+    "type": "Platinum",
+    "purity": "950",
+    "gross": 10.036,
+    "non": 0.02,
+    "net": 10.016,
+    "gem": "Sapphire",
+    "qty": 1,
+    "ct": 0.1,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Platinum 950",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Opal",
+      "Tourmaline"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Office wear",
+      "Engagement",
+      "Special occasion"
+    ],
+    "style": "Luxury",
+    "stock": 3,
+    "photo": "SJ107",
+    "detail": "SJ107d",
+    "featured": false
+  },
+  {
+    "id": "SJ108",
+    "name": "Pari Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Dawn",
+    "short": "Traditional signet in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Dawn interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 10.392,
+    "non": 0.04,
+    "net": 10.352,
+    "gem": "Emerald",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Pearl",
+      "Tanzanite"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Special occasion",
+      "Anniversary"
+    ],
+    "style": "Traditional",
+    "stock": 4,
+    "photo": "SJ108",
+    "detail": "SJ108d",
+    "featured": false
+  },
+  {
+    "id": "SJ109",
+    "name": "Meera Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Lotus Lake",
+    "short": "Contemporary signet in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Lotus Lake interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 10.748,
+    "non": 0.06,
+    "net": 10.688,
+    "gem": "Diamond",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2880,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Silver 925",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Citrine",
+      "Lab-grown-diamond"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday",
+      "Special occasion"
+    ],
+    "style": "Contemporary",
+    "stock": 5,
+    "photo": "SJ109",
+    "detail": "SJ109d",
+    "featured": false
+  },
+  {
+    "id": "SJ110",
+    "name": "Avni Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Monsoon",
+    "short": "Minimalist signet in Rose gold 18K.",
+    "description": "A ruby motif anchors this Monsoon interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 11.044,
+    "non": 0.02,
+    "net": 11.024,
+    "gem": "Ruby",
+    "qty": 1,
+    "ct": 0.1,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Silver 925",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Tourmaline",
+      "Amethyst"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Minimalist",
+    "stock": 6,
+    "photo": "SJ110",
+    "detail": "SJ110d",
+    "featured": false
+  },
+  {
+    "id": "SJ111",
+    "name": "Jiya Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Sun Temple",
+    "short": "Statement signet in Silver 925.",
+    "description": "A sapphire motif anchors this Sun Temple interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Silver 925",
+    "type": "Silver",
+    "purity": "925",
+    "gross": 11.4,
+    "non": 0.04,
+    "net": 11.36,
+    "gem": "Sapphire",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Silver 925",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Tanzanite",
+      "Garnet"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Special occasion"
+    ],
+    "style": "Statement",
+    "stock": 2,
+    "photo": "SJ111",
+    "detail": "SJ111d",
+    "featured": false
+  },
+  {
+    "id": "SJ112",
+    "name": "Indu Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Nocturne",
+    "short": "Vintage-inspired signet in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Nocturne interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 11.756,
+    "non": 0.06,
+    "net": 11.696,
+    "gem": "Emerald",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2910,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Silver 925",
+      "Platinum 950",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Lab-grown-diamond",
+      "Aquamarine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Special occasion"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 3,
+    "photo": "SJ112",
+    "detail": "SJ112d",
+    "featured": false
+  },
+  {
+    "id": "SJ113",
+    "name": "Ruhi Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Petal",
+    "short": "Luxury signet in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Petal interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 12.052,
+    "non": 0.02,
+    "net": 12.032,
+    "gem": "Diamond",
+    "qty": 1,
+    "ct": 0.1,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Diamond",
+      "Amethyst",
+      "Topaz"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Luxury",
+    "stock": 4,
+    "photo": "SJ113",
+    "detail": "SJ113d",
+    "featured": false
+  },
+  {
+    "id": "SJ114",
+    "name": "Kavya Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "River Song",
+    "short": "Traditional signet in Rose gold 18K.",
+    "description": "A ruby motif anchors this River Song interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 12.408,
+    "non": 0.04,
+    "net": 12.368,
+    "gem": "Ruby",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "White gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Ruby",
+      "Garnet",
+      "Peridot"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Daily wear",
+      "Wedding",
+      "Special occasion"
+    ],
+    "style": "Traditional",
+    "stock": 5,
+    "photo": "SJ114",
+    "detail": "SJ114d",
+    "featured": false
+  },
+  {
+    "id": "SJ115",
+    "name": "Rhea Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Heirloom",
+    "short": "Contemporary signet in White gold 18K.",
+    "description": "A sapphire motif anchors this Heirloom interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "White gold 18K",
+    "type": "White gold",
+    "purity": "18K",
+    "gross": 12.764,
+    "non": 0.06,
+    "net": 12.704,
+    "gem": "Sapphire",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2940,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "White gold 18K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Sapphire",
+      "Aquamarine",
+      "Opal"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Office wear",
+      "Engagement",
+      "Special occasion"
+    ],
+    "style": "Contemporary",
+    "stock": 6,
+    "photo": "SJ115",
+    "detail": "SJ115d",
+    "featured": false
+  },
+  {
+    "id": "SJ116",
+    "name": "Sona Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Moonlit Court",
+    "short": "Minimalist signet in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Moonlit Court interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 13.06,
+    "non": 0.02,
+    "net": 13.04,
+    "gem": "Emerald",
+    "qty": 1,
+    "ct": 0.1,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "White gold 18K",
+      "Platinum 950",
+      "Silver 925"
+    ],
+    "gems": [
+      "Emerald",
+      "Topaz",
+      "Pearl"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Special occasion",
+      "Anniversary"
+    ],
+    "style": "Minimalist",
+    "stock": 2,
+    "photo": "SJ116",
+    "detail": "SJ116d",
+    "featured": false
+  },
+  {
+    "id": "SJ117",
+    "name": "Asha Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Deccan Rose",
+    "short": "Statement signet in Yellow gold 18K.",
+    "description": "A diamond motif anchors this Deccan Rose interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 18K",
+    "type": "Yellow gold",
+    "purity": "18K",
+    "gross": 13.416,
+    "non": 0.04,
+    "net": 13.376,
+    "gem": "Diamond",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Diamond",
+      "Peridot",
+      "Citrine"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Wedding",
+      "Birthday",
+      "Special occasion"
+    ],
+    "style": "Statement",
+    "stock": 3,
+    "photo": "SJ117",
+    "detail": "SJ117d",
+    "featured": false
+  },
+  {
+    "id": "SJ118",
+    "name": "Anvi Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Silk Road",
+    "short": "Vintage-inspired signet in Rose gold 18K.",
+    "description": "A ruby motif anchors this Silk Road interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Rose gold 18K",
+    "type": "Rose gold",
+    "purity": "18K",
+    "gross": 13.772,
+    "non": 0.06,
+    "net": 13.712,
+    "gem": "Ruby",
+    "qty": 3,
+    "ct": 0.3,
+    "basis": "Per carat",
+    "method": "Fixed",
+    "making": 2970,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Rose gold 18K",
+      "Yellow gold 18K",
+      "Platinum 950",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Ruby",
+      "Opal",
+      "Tourmaline"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Engagement",
+      "Festival",
+      "Special occasion"
+    ],
+    "style": "Vintage-inspired",
+    "stock": 4,
+    "photo": "SJ118",
+    "detail": "SJ118d",
+    "featured": false
+  },
+  {
+    "id": "SJ119",
+    "name": "Diya Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Jade Garden",
+    "short": "Luxury signet in Platinum 950.",
+    "description": "A sapphire motif anchors this Jade Garden interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Platinum 950",
+    "type": "Platinum",
+    "purity": "950",
+    "gross": 14.068,
+    "non": 0.02,
+    "net": 14.048,
+    "gem": "Sapphire",
+    "qty": 1,
+    "ct": 0.1,
+    "basis": "Per stone",
+    "method": "Per gram",
+    "making": 480,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Platinum 950",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Yellow gold 22K",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Sapphire",
+      "Pearl",
+      "Tanzanite"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Anniversary",
+      "Daily wear",
+      "Special occasion"
+    ],
+    "style": "Luxury",
+    "stock": 5,
+    "photo": "SJ119",
+    "detail": "SJ119d",
+    "featured": false
+  },
+  {
+    "id": "SJ120",
+    "name": "Ira Signet",
+    "category": "Men\u2019s jewellery",
+    "tags": [
+      "Signet",
+      "Rings"
+    ],
+    "collection": "Dawn",
+    "short": "Traditional signet in Yellow gold 22K.",
+    "description": "A emerald motif anchors this Dawn interpretation of the signet. Explore a softer satin surface or a bright polish.",
+    "metal": "Yellow gold 22K",
+    "type": "Yellow gold",
+    "purity": "22K",
+    "gross": 14.424,
+    "non": 0.04,
+    "net": 14.384,
+    "gem": "Emerald",
+    "qty": 2,
+    "ct": 0.2,
+    "basis": "Fixed",
+    "method": "Percent",
+    "making": 12,
+    "sizes": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "metals": [
+      "Yellow gold 22K",
+      "Yellow gold 18K",
+      "Rose gold 18K",
+      "Platinum 950",
+      "Silver 925",
+      "White gold 18K"
+    ],
+    "gems": [
+      "Emerald",
+      "Citrine",
+      "Lab-grown-diamond"
+    ],
+    "shapes": [
+      "Oval",
+      "Round"
+    ],
+    "engrave": true,
+    "finishes": [
+      "Polished",
+      "Satin"
+    ],
+    "occasion": [
+      "Birthday",
+      "Office wear",
+      "Special occasion"
+    ],
+    "style": "Traditional",
+    "stock": 6,
+    "photo": "SJ120",
+    "detail": "SJ120d",
+    "featured": false
+  }
+]

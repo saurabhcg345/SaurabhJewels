@@ -1,0 +1,2522 @@
+[
+  {
+    "id": "SJ001-0",
+    "product": "SJ001",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "15"
+  },
+  {
+    "id": "SJ001-1",
+    "product": "SJ001",
+    "metal": "Rose gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "15"
+  },
+  {
+    "id": "SJ001-2",
+    "product": "SJ001",
+    "metal": "White gold 18K",
+    "gem": "Aquamarine",
+    "size": "15"
+  },
+  {
+    "id": "SJ002-0",
+    "product": "SJ002",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "15"
+  },
+  {
+    "id": "SJ002-1",
+    "product": "SJ002",
+    "metal": "Yellow gold 18K",
+    "gem": "Amethyst",
+    "size": "15"
+  },
+  {
+    "id": "SJ002-2",
+    "product": "SJ002",
+    "metal": "White gold 18K",
+    "gem": "Topaz",
+    "size": "15"
+  },
+  {
+    "id": "SJ003-0",
+    "product": "SJ003",
+    "metal": "White gold 18K",
+    "gem": "Sapphire",
+    "size": "15"
+  },
+  {
+    "id": "SJ003-1",
+    "product": "SJ003",
+    "metal": "Yellow gold 18K",
+    "gem": "Garnet",
+    "size": "15"
+  },
+  {
+    "id": "SJ003-2",
+    "product": "SJ003",
+    "metal": "Rose gold 18K",
+    "gem": "Peridot",
+    "size": "15"
+  },
+  {
+    "id": "SJ004-0",
+    "product": "SJ004",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "15"
+  },
+  {
+    "id": "SJ004-1",
+    "product": "SJ004",
+    "metal": "Yellow gold 18K",
+    "gem": "Aquamarine",
+    "size": "15"
+  },
+  {
+    "id": "SJ004-2",
+    "product": "SJ004",
+    "metal": "Rose gold 18K",
+    "gem": "Opal",
+    "size": "15"
+  },
+  {
+    "id": "SJ005-0",
+    "product": "SJ005",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "15"
+  },
+  {
+    "id": "SJ005-1",
+    "product": "SJ005",
+    "metal": "Rose gold 18K",
+    "gem": "Topaz",
+    "size": "15"
+  },
+  {
+    "id": "SJ005-2",
+    "product": "SJ005",
+    "metal": "Platinum 950",
+    "gem": "Pearl",
+    "size": "15"
+  },
+  {
+    "id": "SJ006-0",
+    "product": "SJ006",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "15"
+  },
+  {
+    "id": "SJ006-1",
+    "product": "SJ006",
+    "metal": "Yellow gold 18K",
+    "gem": "Peridot",
+    "size": "15"
+  },
+  {
+    "id": "SJ006-2",
+    "product": "SJ006",
+    "metal": "Platinum 950",
+    "gem": "Citrine",
+    "size": "15"
+  },
+  {
+    "id": "SJ007-0",
+    "product": "SJ007",
+    "metal": "Platinum 950",
+    "gem": "Sapphire",
+    "size": "15"
+  },
+  {
+    "id": "SJ007-1",
+    "product": "SJ007",
+    "metal": "Yellow gold 18K",
+    "gem": "Opal",
+    "size": "15"
+  },
+  {
+    "id": "SJ007-2",
+    "product": "SJ007",
+    "metal": "Rose gold 18K",
+    "gem": "Tourmaline",
+    "size": "15"
+  },
+  {
+    "id": "SJ008-0",
+    "product": "SJ008",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "15"
+  },
+  {
+    "id": "SJ008-1",
+    "product": "SJ008",
+    "metal": "Yellow gold 18K",
+    "gem": "Pearl",
+    "size": "15"
+  },
+  {
+    "id": "SJ008-2",
+    "product": "SJ008",
+    "metal": "Rose gold 18K",
+    "gem": "Tanzanite",
+    "size": "15"
+  },
+  {
+    "id": "SJ009-0",
+    "product": "SJ009",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "15"
+  },
+  {
+    "id": "SJ009-1",
+    "product": "SJ009",
+    "metal": "Rose gold 18K",
+    "gem": "Citrine",
+    "size": "15"
+  },
+  {
+    "id": "SJ009-2",
+    "product": "SJ009",
+    "metal": "Silver 925",
+    "gem": "Lab-grown-diamond",
+    "size": "15"
+  },
+  {
+    "id": "SJ010-0",
+    "product": "SJ010",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "15"
+  },
+  {
+    "id": "SJ010-1",
+    "product": "SJ010",
+    "metal": "Yellow gold 18K",
+    "gem": "Tourmaline",
+    "size": "15"
+  },
+  {
+    "id": "SJ010-2",
+    "product": "SJ010",
+    "metal": "Silver 925",
+    "gem": "Amethyst",
+    "size": "15"
+  },
+  {
+    "id": "SJ011-0",
+    "product": "SJ011",
+    "metal": "Silver 925",
+    "gem": "Sapphire",
+    "size": "15"
+  },
+  {
+    "id": "SJ011-1",
+    "product": "SJ011",
+    "metal": "Yellow gold 18K",
+    "gem": "Tanzanite",
+    "size": "15"
+  },
+  {
+    "id": "SJ011-2",
+    "product": "SJ011",
+    "metal": "Rose gold 18K",
+    "gem": "Garnet",
+    "size": "15"
+  },
+  {
+    "id": "SJ012-0",
+    "product": "SJ012",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "15"
+  },
+  {
+    "id": "SJ012-1",
+    "product": "SJ012",
+    "metal": "Yellow gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "15"
+  },
+  {
+    "id": "SJ012-2",
+    "product": "SJ012",
+    "metal": "Rose gold 18K",
+    "gem": "Aquamarine",
+    "size": "15"
+  },
+  {
+    "id": "SJ013-0",
+    "product": "SJ013",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "15"
+  },
+  {
+    "id": "SJ013-1",
+    "product": "SJ013",
+    "metal": "Rose gold 18K",
+    "gem": "Amethyst",
+    "size": "15"
+  },
+  {
+    "id": "SJ013-2",
+    "product": "SJ013",
+    "metal": "White gold 18K",
+    "gem": "Topaz",
+    "size": "15"
+  },
+  {
+    "id": "SJ014-0",
+    "product": "SJ014",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "15"
+  },
+  {
+    "id": "SJ014-1",
+    "product": "SJ014",
+    "metal": "Yellow gold 18K",
+    "gem": "Garnet",
+    "size": "15"
+  },
+  {
+    "id": "SJ014-2",
+    "product": "SJ014",
+    "metal": "White gold 18K",
+    "gem": "Peridot",
+    "size": "15"
+  },
+  {
+    "id": "SJ015-0",
+    "product": "SJ015",
+    "metal": "White gold 18K",
+    "gem": "Sapphire",
+    "size": "15"
+  },
+  {
+    "id": "SJ015-1",
+    "product": "SJ015",
+    "metal": "Yellow gold 18K",
+    "gem": "Aquamarine",
+    "size": "15"
+  },
+  {
+    "id": "SJ015-2",
+    "product": "SJ015",
+    "metal": "Rose gold 18K",
+    "gem": "Opal",
+    "size": "15"
+  },
+  {
+    "id": "SJ016-0",
+    "product": "SJ016",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "15"
+  },
+  {
+    "id": "SJ016-1",
+    "product": "SJ016",
+    "metal": "Yellow gold 18K",
+    "gem": "Topaz",
+    "size": "15"
+  },
+  {
+    "id": "SJ016-2",
+    "product": "SJ016",
+    "metal": "Rose gold 18K",
+    "gem": "Pearl",
+    "size": "15"
+  },
+  {
+    "id": "SJ017-0",
+    "product": "SJ017",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "15"
+  },
+  {
+    "id": "SJ017-1",
+    "product": "SJ017",
+    "metal": "Rose gold 18K",
+    "gem": "Peridot",
+    "size": "15"
+  },
+  {
+    "id": "SJ017-2",
+    "product": "SJ017",
+    "metal": "Platinum 950",
+    "gem": "Citrine",
+    "size": "15"
+  },
+  {
+    "id": "SJ018-0",
+    "product": "SJ018",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "15"
+  },
+  {
+    "id": "SJ018-1",
+    "product": "SJ018",
+    "metal": "Yellow gold 18K",
+    "gem": "Opal",
+    "size": "15"
+  },
+  {
+    "id": "SJ018-2",
+    "product": "SJ018",
+    "metal": "Platinum 950",
+    "gem": "Tourmaline",
+    "size": "15"
+  },
+  {
+    "id": "SJ019-0",
+    "product": "SJ019",
+    "metal": "Platinum 950",
+    "gem": "Sapphire",
+    "size": "15"
+  },
+  {
+    "id": "SJ019-1",
+    "product": "SJ019",
+    "metal": "Yellow gold 18K",
+    "gem": "Pearl",
+    "size": "15"
+  },
+  {
+    "id": "SJ019-2",
+    "product": "SJ019",
+    "metal": "Rose gold 18K",
+    "gem": "Tanzanite",
+    "size": "15"
+  },
+  {
+    "id": "SJ020-0",
+    "product": "SJ020",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "15"
+  },
+  {
+    "id": "SJ020-1",
+    "product": "SJ020",
+    "metal": "Yellow gold 18K",
+    "gem": "Citrine",
+    "size": "15"
+  },
+  {
+    "id": "SJ020-2",
+    "product": "SJ020",
+    "metal": "Rose gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "15"
+  },
+  {
+    "id": "SJ021-0",
+    "product": "SJ021",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ021-1",
+    "product": "SJ021",
+    "metal": "Rose gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ021-2",
+    "product": "SJ021",
+    "metal": "White gold 18K",
+    "gem": "Aquamarine",
+    "size": "40"
+  },
+  {
+    "id": "SJ022-0",
+    "product": "SJ022",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "40"
+  },
+  {
+    "id": "SJ022-1",
+    "product": "SJ022",
+    "metal": "Yellow gold 18K",
+    "gem": "Amethyst",
+    "size": "40"
+  },
+  {
+    "id": "SJ022-2",
+    "product": "SJ022",
+    "metal": "White gold 18K",
+    "gem": "Topaz",
+    "size": "40"
+  },
+  {
+    "id": "SJ023-0",
+    "product": "SJ023",
+    "metal": "White gold 18K",
+    "gem": "Sapphire",
+    "size": "40"
+  },
+  {
+    "id": "SJ023-1",
+    "product": "SJ023",
+    "metal": "Yellow gold 18K",
+    "gem": "Garnet",
+    "size": "40"
+  },
+  {
+    "id": "SJ023-2",
+    "product": "SJ023",
+    "metal": "Rose gold 18K",
+    "gem": "Peridot",
+    "size": "40"
+  },
+  {
+    "id": "SJ024-0",
+    "product": "SJ024",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "40"
+  },
+  {
+    "id": "SJ024-1",
+    "product": "SJ024",
+    "metal": "Yellow gold 18K",
+    "gem": "Aquamarine",
+    "size": "40"
+  },
+  {
+    "id": "SJ024-2",
+    "product": "SJ024",
+    "metal": "Rose gold 18K",
+    "gem": "Opal",
+    "size": "40"
+  },
+  {
+    "id": "SJ025-0",
+    "product": "SJ025",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ025-1",
+    "product": "SJ025",
+    "metal": "Rose gold 18K",
+    "gem": "Topaz",
+    "size": "40"
+  },
+  {
+    "id": "SJ025-2",
+    "product": "SJ025",
+    "metal": "Platinum 950",
+    "gem": "Pearl",
+    "size": "40"
+  },
+  {
+    "id": "SJ026-0",
+    "product": "SJ026",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "40"
+  },
+  {
+    "id": "SJ026-1",
+    "product": "SJ026",
+    "metal": "Yellow gold 18K",
+    "gem": "Peridot",
+    "size": "40"
+  },
+  {
+    "id": "SJ026-2",
+    "product": "SJ026",
+    "metal": "Platinum 950",
+    "gem": "Citrine",
+    "size": "40"
+  },
+  {
+    "id": "SJ027-0",
+    "product": "SJ027",
+    "metal": "Platinum 950",
+    "gem": "Sapphire",
+    "size": "40"
+  },
+  {
+    "id": "SJ027-1",
+    "product": "SJ027",
+    "metal": "Yellow gold 18K",
+    "gem": "Opal",
+    "size": "40"
+  },
+  {
+    "id": "SJ027-2",
+    "product": "SJ027",
+    "metal": "Rose gold 18K",
+    "gem": "Tourmaline",
+    "size": "40"
+  },
+  {
+    "id": "SJ028-0",
+    "product": "SJ028",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "40"
+  },
+  {
+    "id": "SJ028-1",
+    "product": "SJ028",
+    "metal": "Yellow gold 18K",
+    "gem": "Pearl",
+    "size": "40"
+  },
+  {
+    "id": "SJ028-2",
+    "product": "SJ028",
+    "metal": "Rose gold 18K",
+    "gem": "Tanzanite",
+    "size": "40"
+  },
+  {
+    "id": "SJ029-0",
+    "product": "SJ029",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ029-1",
+    "product": "SJ029",
+    "metal": "Rose gold 18K",
+    "gem": "Citrine",
+    "size": "40"
+  },
+  {
+    "id": "SJ029-2",
+    "product": "SJ029",
+    "metal": "Silver 925",
+    "gem": "Lab-grown-diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ030-0",
+    "product": "SJ030",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "40"
+  },
+  {
+    "id": "SJ030-1",
+    "product": "SJ030",
+    "metal": "Yellow gold 18K",
+    "gem": "Tourmaline",
+    "size": "40"
+  },
+  {
+    "id": "SJ030-2",
+    "product": "SJ030",
+    "metal": "Silver 925",
+    "gem": "Amethyst",
+    "size": "40"
+  },
+  {
+    "id": "SJ031-0",
+    "product": "SJ031",
+    "metal": "Silver 925",
+    "gem": "Sapphire",
+    "size": "40"
+  },
+  {
+    "id": "SJ031-1",
+    "product": "SJ031",
+    "metal": "Yellow gold 18K",
+    "gem": "Tanzanite",
+    "size": "40"
+  },
+  {
+    "id": "SJ031-2",
+    "product": "SJ031",
+    "metal": "Rose gold 18K",
+    "gem": "Garnet",
+    "size": "40"
+  },
+  {
+    "id": "SJ032-0",
+    "product": "SJ032",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "40"
+  },
+  {
+    "id": "SJ032-1",
+    "product": "SJ032",
+    "metal": "Yellow gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ032-2",
+    "product": "SJ032",
+    "metal": "Rose gold 18K",
+    "gem": "Aquamarine",
+    "size": "40"
+  },
+  {
+    "id": "SJ033-0",
+    "product": "SJ033",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ033-1",
+    "product": "SJ033",
+    "metal": "Rose gold 18K",
+    "gem": "Amethyst",
+    "size": "40"
+  },
+  {
+    "id": "SJ033-2",
+    "product": "SJ033",
+    "metal": "White gold 18K",
+    "gem": "Topaz",
+    "size": "40"
+  },
+  {
+    "id": "SJ034-0",
+    "product": "SJ034",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "40"
+  },
+  {
+    "id": "SJ034-1",
+    "product": "SJ034",
+    "metal": "Yellow gold 18K",
+    "gem": "Garnet",
+    "size": "40"
+  },
+  {
+    "id": "SJ034-2",
+    "product": "SJ034",
+    "metal": "White gold 18K",
+    "gem": "Peridot",
+    "size": "40"
+  },
+  {
+    "id": "SJ035-0",
+    "product": "SJ035",
+    "metal": "White gold 18K",
+    "gem": "Sapphire",
+    "size": "40"
+  },
+  {
+    "id": "SJ035-1",
+    "product": "SJ035",
+    "metal": "Yellow gold 18K",
+    "gem": "Aquamarine",
+    "size": "40"
+  },
+  {
+    "id": "SJ035-2",
+    "product": "SJ035",
+    "metal": "Rose gold 18K",
+    "gem": "Opal",
+    "size": "40"
+  },
+  {
+    "id": "SJ036-0",
+    "product": "SJ036",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "40"
+  },
+  {
+    "id": "SJ036-1",
+    "product": "SJ036",
+    "metal": "Yellow gold 18K",
+    "gem": "Topaz",
+    "size": "40"
+  },
+  {
+    "id": "SJ036-2",
+    "product": "SJ036",
+    "metal": "Rose gold 18K",
+    "gem": "Pearl",
+    "size": "40"
+  },
+  {
+    "id": "SJ037-0",
+    "product": "SJ037",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ037-1",
+    "product": "SJ037",
+    "metal": "Rose gold 18K",
+    "gem": "Peridot",
+    "size": "40"
+  },
+  {
+    "id": "SJ037-2",
+    "product": "SJ037",
+    "metal": "Platinum 950",
+    "gem": "Citrine",
+    "size": "40"
+  },
+  {
+    "id": "SJ038-0",
+    "product": "SJ038",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "40"
+  },
+  {
+    "id": "SJ038-1",
+    "product": "SJ038",
+    "metal": "Yellow gold 18K",
+    "gem": "Opal",
+    "size": "40"
+  },
+  {
+    "id": "SJ038-2",
+    "product": "SJ038",
+    "metal": "Platinum 950",
+    "gem": "Tourmaline",
+    "size": "40"
+  },
+  {
+    "id": "SJ039-0",
+    "product": "SJ039",
+    "metal": "Platinum 950",
+    "gem": "Sapphire",
+    "size": "40"
+  },
+  {
+    "id": "SJ039-1",
+    "product": "SJ039",
+    "metal": "Yellow gold 18K",
+    "gem": "Pearl",
+    "size": "40"
+  },
+  {
+    "id": "SJ039-2",
+    "product": "SJ039",
+    "metal": "Rose gold 18K",
+    "gem": "Tanzanite",
+    "size": "40"
+  },
+  {
+    "id": "SJ040-0",
+    "product": "SJ040",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "40"
+  },
+  {
+    "id": "SJ040-1",
+    "product": "SJ040",
+    "metal": "Yellow gold 18K",
+    "gem": "Citrine",
+    "size": "40"
+  },
+  {
+    "id": "SJ040-2",
+    "product": "SJ040",
+    "metal": "Rose gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ041-0",
+    "product": "SJ041",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "One size"
+  },
+  {
+    "id": "SJ041-1",
+    "product": "SJ041",
+    "metal": "Rose gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "One size"
+  },
+  {
+    "id": "SJ041-2",
+    "product": "SJ041",
+    "metal": "White gold 18K",
+    "gem": "Aquamarine",
+    "size": "One size"
+  },
+  {
+    "id": "SJ042-0",
+    "product": "SJ042",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "One size"
+  },
+  {
+    "id": "SJ042-1",
+    "product": "SJ042",
+    "metal": "Yellow gold 18K",
+    "gem": "Amethyst",
+    "size": "One size"
+  },
+  {
+    "id": "SJ042-2",
+    "product": "SJ042",
+    "metal": "White gold 18K",
+    "gem": "Topaz",
+    "size": "One size"
+  },
+  {
+    "id": "SJ043-0",
+    "product": "SJ043",
+    "metal": "White gold 18K",
+    "gem": "Sapphire",
+    "size": "One size"
+  },
+  {
+    "id": "SJ043-1",
+    "product": "SJ043",
+    "metal": "Yellow gold 18K",
+    "gem": "Garnet",
+    "size": "One size"
+  },
+  {
+    "id": "SJ043-2",
+    "product": "SJ043",
+    "metal": "Rose gold 18K",
+    "gem": "Peridot",
+    "size": "One size"
+  },
+  {
+    "id": "SJ044-0",
+    "product": "SJ044",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "One size"
+  },
+  {
+    "id": "SJ044-1",
+    "product": "SJ044",
+    "metal": "Yellow gold 18K",
+    "gem": "Aquamarine",
+    "size": "One size"
+  },
+  {
+    "id": "SJ044-2",
+    "product": "SJ044",
+    "metal": "Rose gold 18K",
+    "gem": "Opal",
+    "size": "One size"
+  },
+  {
+    "id": "SJ045-0",
+    "product": "SJ045",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "One size"
+  },
+  {
+    "id": "SJ045-1",
+    "product": "SJ045",
+    "metal": "Rose gold 18K",
+    "gem": "Topaz",
+    "size": "One size"
+  },
+  {
+    "id": "SJ045-2",
+    "product": "SJ045",
+    "metal": "Platinum 950",
+    "gem": "Pearl",
+    "size": "One size"
+  },
+  {
+    "id": "SJ046-0",
+    "product": "SJ046",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "One size"
+  },
+  {
+    "id": "SJ046-1",
+    "product": "SJ046",
+    "metal": "Yellow gold 18K",
+    "gem": "Peridot",
+    "size": "One size"
+  },
+  {
+    "id": "SJ046-2",
+    "product": "SJ046",
+    "metal": "Platinum 950",
+    "gem": "Citrine",
+    "size": "One size"
+  },
+  {
+    "id": "SJ047-0",
+    "product": "SJ047",
+    "metal": "Platinum 950",
+    "gem": "Sapphire",
+    "size": "One size"
+  },
+  {
+    "id": "SJ047-1",
+    "product": "SJ047",
+    "metal": "Yellow gold 18K",
+    "gem": "Opal",
+    "size": "One size"
+  },
+  {
+    "id": "SJ047-2",
+    "product": "SJ047",
+    "metal": "Rose gold 18K",
+    "gem": "Tourmaline",
+    "size": "One size"
+  },
+  {
+    "id": "SJ048-0",
+    "product": "SJ048",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "One size"
+  },
+  {
+    "id": "SJ048-1",
+    "product": "SJ048",
+    "metal": "Yellow gold 18K",
+    "gem": "Pearl",
+    "size": "One size"
+  },
+  {
+    "id": "SJ048-2",
+    "product": "SJ048",
+    "metal": "Rose gold 18K",
+    "gem": "Tanzanite",
+    "size": "One size"
+  },
+  {
+    "id": "SJ049-0",
+    "product": "SJ049",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "One size"
+  },
+  {
+    "id": "SJ049-1",
+    "product": "SJ049",
+    "metal": "Rose gold 18K",
+    "gem": "Citrine",
+    "size": "One size"
+  },
+  {
+    "id": "SJ049-2",
+    "product": "SJ049",
+    "metal": "Silver 925",
+    "gem": "Lab-grown-diamond",
+    "size": "One size"
+  },
+  {
+    "id": "SJ050-0",
+    "product": "SJ050",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "One size"
+  },
+  {
+    "id": "SJ050-1",
+    "product": "SJ050",
+    "metal": "Yellow gold 18K",
+    "gem": "Tourmaline",
+    "size": "One size"
+  },
+  {
+    "id": "SJ050-2",
+    "product": "SJ050",
+    "metal": "Silver 925",
+    "gem": "Amethyst",
+    "size": "One size"
+  },
+  {
+    "id": "SJ051-0",
+    "product": "SJ051",
+    "metal": "Silver 925",
+    "gem": "Sapphire",
+    "size": "One size"
+  },
+  {
+    "id": "SJ051-1",
+    "product": "SJ051",
+    "metal": "Yellow gold 18K",
+    "gem": "Tanzanite",
+    "size": "One size"
+  },
+  {
+    "id": "SJ051-2",
+    "product": "SJ051",
+    "metal": "Rose gold 18K",
+    "gem": "Garnet",
+    "size": "One size"
+  },
+  {
+    "id": "SJ052-0",
+    "product": "SJ052",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "One size"
+  },
+  {
+    "id": "SJ052-1",
+    "product": "SJ052",
+    "metal": "Yellow gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "One size"
+  },
+  {
+    "id": "SJ052-2",
+    "product": "SJ052",
+    "metal": "Rose gold 18K",
+    "gem": "Aquamarine",
+    "size": "One size"
+  },
+  {
+    "id": "SJ053-0",
+    "product": "SJ053",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "One size"
+  },
+  {
+    "id": "SJ053-1",
+    "product": "SJ053",
+    "metal": "Rose gold 18K",
+    "gem": "Amethyst",
+    "size": "One size"
+  },
+  {
+    "id": "SJ053-2",
+    "product": "SJ053",
+    "metal": "White gold 18K",
+    "gem": "Topaz",
+    "size": "One size"
+  },
+  {
+    "id": "SJ054-0",
+    "product": "SJ054",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "One size"
+  },
+  {
+    "id": "SJ054-1",
+    "product": "SJ054",
+    "metal": "Yellow gold 18K",
+    "gem": "Garnet",
+    "size": "One size"
+  },
+  {
+    "id": "SJ054-2",
+    "product": "SJ054",
+    "metal": "White gold 18K",
+    "gem": "Peridot",
+    "size": "One size"
+  },
+  {
+    "id": "SJ055-0",
+    "product": "SJ055",
+    "metal": "White gold 18K",
+    "gem": "Sapphire",
+    "size": "One size"
+  },
+  {
+    "id": "SJ055-1",
+    "product": "SJ055",
+    "metal": "Yellow gold 18K",
+    "gem": "Aquamarine",
+    "size": "One size"
+  },
+  {
+    "id": "SJ055-2",
+    "product": "SJ055",
+    "metal": "Rose gold 18K",
+    "gem": "Opal",
+    "size": "One size"
+  },
+  {
+    "id": "SJ056-0",
+    "product": "SJ056",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "One size"
+  },
+  {
+    "id": "SJ056-1",
+    "product": "SJ056",
+    "metal": "Yellow gold 18K",
+    "gem": "Topaz",
+    "size": "One size"
+  },
+  {
+    "id": "SJ056-2",
+    "product": "SJ056",
+    "metal": "Rose gold 18K",
+    "gem": "Pearl",
+    "size": "One size"
+  },
+  {
+    "id": "SJ057-0",
+    "product": "SJ057",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "One size"
+  },
+  {
+    "id": "SJ057-1",
+    "product": "SJ057",
+    "metal": "Rose gold 18K",
+    "gem": "Peridot",
+    "size": "One size"
+  },
+  {
+    "id": "SJ057-2",
+    "product": "SJ057",
+    "metal": "Platinum 950",
+    "gem": "Citrine",
+    "size": "One size"
+  },
+  {
+    "id": "SJ058-0",
+    "product": "SJ058",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "One size"
+  },
+  {
+    "id": "SJ058-1",
+    "product": "SJ058",
+    "metal": "Yellow gold 18K",
+    "gem": "Opal",
+    "size": "One size"
+  },
+  {
+    "id": "SJ058-2",
+    "product": "SJ058",
+    "metal": "Platinum 950",
+    "gem": "Tourmaline",
+    "size": "One size"
+  },
+  {
+    "id": "SJ059-0",
+    "product": "SJ059",
+    "metal": "Platinum 950",
+    "gem": "Sapphire",
+    "size": "One size"
+  },
+  {
+    "id": "SJ059-1",
+    "product": "SJ059",
+    "metal": "Yellow gold 18K",
+    "gem": "Pearl",
+    "size": "One size"
+  },
+  {
+    "id": "SJ059-2",
+    "product": "SJ059",
+    "metal": "Rose gold 18K",
+    "gem": "Tanzanite",
+    "size": "One size"
+  },
+  {
+    "id": "SJ060-0",
+    "product": "SJ060",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "One size"
+  },
+  {
+    "id": "SJ060-1",
+    "product": "SJ060",
+    "metal": "Yellow gold 18K",
+    "gem": "Citrine",
+    "size": "One size"
+  },
+  {
+    "id": "SJ060-2",
+    "product": "SJ060",
+    "metal": "Rose gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "One size"
+  },
+  {
+    "id": "SJ061-0",
+    "product": "SJ061",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "56"
+  },
+  {
+    "id": "SJ061-1",
+    "product": "SJ061",
+    "metal": "Rose gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "56"
+  },
+  {
+    "id": "SJ061-2",
+    "product": "SJ061",
+    "metal": "White gold 18K",
+    "gem": "Aquamarine",
+    "size": "56"
+  },
+  {
+    "id": "SJ062-0",
+    "product": "SJ062",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "56"
+  },
+  {
+    "id": "SJ062-1",
+    "product": "SJ062",
+    "metal": "Yellow gold 18K",
+    "gem": "Amethyst",
+    "size": "56"
+  },
+  {
+    "id": "SJ062-2",
+    "product": "SJ062",
+    "metal": "White gold 18K",
+    "gem": "Topaz",
+    "size": "56"
+  },
+  {
+    "id": "SJ063-0",
+    "product": "SJ063",
+    "metal": "White gold 18K",
+    "gem": "Sapphire",
+    "size": "56"
+  },
+  {
+    "id": "SJ063-1",
+    "product": "SJ063",
+    "metal": "Yellow gold 18K",
+    "gem": "Garnet",
+    "size": "56"
+  },
+  {
+    "id": "SJ063-2",
+    "product": "SJ063",
+    "metal": "Rose gold 18K",
+    "gem": "Peridot",
+    "size": "56"
+  },
+  {
+    "id": "SJ064-0",
+    "product": "SJ064",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "56"
+  },
+  {
+    "id": "SJ064-1",
+    "product": "SJ064",
+    "metal": "Yellow gold 18K",
+    "gem": "Aquamarine",
+    "size": "56"
+  },
+  {
+    "id": "SJ064-2",
+    "product": "SJ064",
+    "metal": "Rose gold 18K",
+    "gem": "Opal",
+    "size": "56"
+  },
+  {
+    "id": "SJ065-0",
+    "product": "SJ065",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "56"
+  },
+  {
+    "id": "SJ065-1",
+    "product": "SJ065",
+    "metal": "Rose gold 18K",
+    "gem": "Topaz",
+    "size": "56"
+  },
+  {
+    "id": "SJ065-2",
+    "product": "SJ065",
+    "metal": "Platinum 950",
+    "gem": "Pearl",
+    "size": "56"
+  },
+  {
+    "id": "SJ066-0",
+    "product": "SJ066",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "56"
+  },
+  {
+    "id": "SJ066-1",
+    "product": "SJ066",
+    "metal": "Yellow gold 18K",
+    "gem": "Peridot",
+    "size": "56"
+  },
+  {
+    "id": "SJ066-2",
+    "product": "SJ066",
+    "metal": "Platinum 950",
+    "gem": "Citrine",
+    "size": "56"
+  },
+  {
+    "id": "SJ067-0",
+    "product": "SJ067",
+    "metal": "Platinum 950",
+    "gem": "Sapphire",
+    "size": "56"
+  },
+  {
+    "id": "SJ067-1",
+    "product": "SJ067",
+    "metal": "Yellow gold 18K",
+    "gem": "Opal",
+    "size": "56"
+  },
+  {
+    "id": "SJ067-2",
+    "product": "SJ067",
+    "metal": "Rose gold 18K",
+    "gem": "Tourmaline",
+    "size": "56"
+  },
+  {
+    "id": "SJ068-0",
+    "product": "SJ068",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "56"
+  },
+  {
+    "id": "SJ068-1",
+    "product": "SJ068",
+    "metal": "Yellow gold 18K",
+    "gem": "Pearl",
+    "size": "56"
+  },
+  {
+    "id": "SJ068-2",
+    "product": "SJ068",
+    "metal": "Rose gold 18K",
+    "gem": "Tanzanite",
+    "size": "56"
+  },
+  {
+    "id": "SJ069-0",
+    "product": "SJ069",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "56"
+  },
+  {
+    "id": "SJ069-1",
+    "product": "SJ069",
+    "metal": "Rose gold 18K",
+    "gem": "Citrine",
+    "size": "56"
+  },
+  {
+    "id": "SJ069-2",
+    "product": "SJ069",
+    "metal": "Silver 925",
+    "gem": "Lab-grown-diamond",
+    "size": "56"
+  },
+  {
+    "id": "SJ070-0",
+    "product": "SJ070",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "56"
+  },
+  {
+    "id": "SJ070-1",
+    "product": "SJ070",
+    "metal": "Yellow gold 18K",
+    "gem": "Tourmaline",
+    "size": "56"
+  },
+  {
+    "id": "SJ070-2",
+    "product": "SJ070",
+    "metal": "Silver 925",
+    "gem": "Amethyst",
+    "size": "56"
+  },
+  {
+    "id": "SJ071-0",
+    "product": "SJ071",
+    "metal": "Silver 925",
+    "gem": "Sapphire",
+    "size": "16"
+  },
+  {
+    "id": "SJ071-1",
+    "product": "SJ071",
+    "metal": "Yellow gold 18K",
+    "gem": "Tanzanite",
+    "size": "16"
+  },
+  {
+    "id": "SJ071-2",
+    "product": "SJ071",
+    "metal": "Rose gold 18K",
+    "gem": "Garnet",
+    "size": "16"
+  },
+  {
+    "id": "SJ072-0",
+    "product": "SJ072",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "16"
+  },
+  {
+    "id": "SJ072-1",
+    "product": "SJ072",
+    "metal": "Yellow gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "16"
+  },
+  {
+    "id": "SJ072-2",
+    "product": "SJ072",
+    "metal": "Rose gold 18K",
+    "gem": "Aquamarine",
+    "size": "16"
+  },
+  {
+    "id": "SJ073-0",
+    "product": "SJ073",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "16"
+  },
+  {
+    "id": "SJ073-1",
+    "product": "SJ073",
+    "metal": "Rose gold 18K",
+    "gem": "Amethyst",
+    "size": "16"
+  },
+  {
+    "id": "SJ073-2",
+    "product": "SJ073",
+    "metal": "White gold 18K",
+    "gem": "Topaz",
+    "size": "16"
+  },
+  {
+    "id": "SJ074-0",
+    "product": "SJ074",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "16"
+  },
+  {
+    "id": "SJ074-1",
+    "product": "SJ074",
+    "metal": "Yellow gold 18K",
+    "gem": "Garnet",
+    "size": "16"
+  },
+  {
+    "id": "SJ074-2",
+    "product": "SJ074",
+    "metal": "White gold 18K",
+    "gem": "Peridot",
+    "size": "16"
+  },
+  {
+    "id": "SJ075-0",
+    "product": "SJ075",
+    "metal": "White gold 18K",
+    "gem": "Sapphire",
+    "size": "16"
+  },
+  {
+    "id": "SJ075-1",
+    "product": "SJ075",
+    "metal": "Yellow gold 18K",
+    "gem": "Aquamarine",
+    "size": "16"
+  },
+  {
+    "id": "SJ075-2",
+    "product": "SJ075",
+    "metal": "Rose gold 18K",
+    "gem": "Opal",
+    "size": "16"
+  },
+  {
+    "id": "SJ076-0",
+    "product": "SJ076",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "16"
+  },
+  {
+    "id": "SJ076-1",
+    "product": "SJ076",
+    "metal": "Yellow gold 18K",
+    "gem": "Topaz",
+    "size": "16"
+  },
+  {
+    "id": "SJ076-2",
+    "product": "SJ076",
+    "metal": "Rose gold 18K",
+    "gem": "Pearl",
+    "size": "16"
+  },
+  {
+    "id": "SJ077-0",
+    "product": "SJ077",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "16"
+  },
+  {
+    "id": "SJ077-1",
+    "product": "SJ077",
+    "metal": "Rose gold 18K",
+    "gem": "Peridot",
+    "size": "16"
+  },
+  {
+    "id": "SJ077-2",
+    "product": "SJ077",
+    "metal": "Platinum 950",
+    "gem": "Citrine",
+    "size": "16"
+  },
+  {
+    "id": "SJ078-0",
+    "product": "SJ078",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "16"
+  },
+  {
+    "id": "SJ078-1",
+    "product": "SJ078",
+    "metal": "Yellow gold 18K",
+    "gem": "Opal",
+    "size": "16"
+  },
+  {
+    "id": "SJ078-2",
+    "product": "SJ078",
+    "metal": "Platinum 950",
+    "gem": "Tourmaline",
+    "size": "16"
+  },
+  {
+    "id": "SJ079-0",
+    "product": "SJ079",
+    "metal": "Platinum 950",
+    "gem": "Sapphire",
+    "size": "16"
+  },
+  {
+    "id": "SJ079-1",
+    "product": "SJ079",
+    "metal": "Yellow gold 18K",
+    "gem": "Pearl",
+    "size": "16"
+  },
+  {
+    "id": "SJ079-2",
+    "product": "SJ079",
+    "metal": "Rose gold 18K",
+    "gem": "Tanzanite",
+    "size": "16"
+  },
+  {
+    "id": "SJ080-0",
+    "product": "SJ080",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "16"
+  },
+  {
+    "id": "SJ080-1",
+    "product": "SJ080",
+    "metal": "Yellow gold 18K",
+    "gem": "Citrine",
+    "size": "16"
+  },
+  {
+    "id": "SJ080-2",
+    "product": "SJ080",
+    "metal": "Rose gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "16"
+  },
+  {
+    "id": "SJ081-0",
+    "product": "SJ081",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ081-1",
+    "product": "SJ081",
+    "metal": "Rose gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ081-2",
+    "product": "SJ081",
+    "metal": "White gold 18K",
+    "gem": "Aquamarine",
+    "size": "40"
+  },
+  {
+    "id": "SJ082-0",
+    "product": "SJ082",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "40"
+  },
+  {
+    "id": "SJ082-1",
+    "product": "SJ082",
+    "metal": "Yellow gold 18K",
+    "gem": "Amethyst",
+    "size": "40"
+  },
+  {
+    "id": "SJ082-2",
+    "product": "SJ082",
+    "metal": "White gold 18K",
+    "gem": "Topaz",
+    "size": "40"
+  },
+  {
+    "id": "SJ083-0",
+    "product": "SJ083",
+    "metal": "White gold 18K",
+    "gem": "Sapphire",
+    "size": "40"
+  },
+  {
+    "id": "SJ083-1",
+    "product": "SJ083",
+    "metal": "Yellow gold 18K",
+    "gem": "Garnet",
+    "size": "40"
+  },
+  {
+    "id": "SJ083-2",
+    "product": "SJ083",
+    "metal": "Rose gold 18K",
+    "gem": "Peridot",
+    "size": "40"
+  },
+  {
+    "id": "SJ084-0",
+    "product": "SJ084",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "40"
+  },
+  {
+    "id": "SJ084-1",
+    "product": "SJ084",
+    "metal": "Yellow gold 18K",
+    "gem": "Aquamarine",
+    "size": "40"
+  },
+  {
+    "id": "SJ084-2",
+    "product": "SJ084",
+    "metal": "Rose gold 18K",
+    "gem": "Opal",
+    "size": "40"
+  },
+  {
+    "id": "SJ085-0",
+    "product": "SJ085",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ085-1",
+    "product": "SJ085",
+    "metal": "Rose gold 18K",
+    "gem": "Topaz",
+    "size": "40"
+  },
+  {
+    "id": "SJ085-2",
+    "product": "SJ085",
+    "metal": "Platinum 950",
+    "gem": "Pearl",
+    "size": "40"
+  },
+  {
+    "id": "SJ086-0",
+    "product": "SJ086",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "40"
+  },
+  {
+    "id": "SJ086-1",
+    "product": "SJ086",
+    "metal": "Yellow gold 18K",
+    "gem": "Peridot",
+    "size": "40"
+  },
+  {
+    "id": "SJ086-2",
+    "product": "SJ086",
+    "metal": "Platinum 950",
+    "gem": "Citrine",
+    "size": "40"
+  },
+  {
+    "id": "SJ087-0",
+    "product": "SJ087",
+    "metal": "Platinum 950",
+    "gem": "Sapphire",
+    "size": "40"
+  },
+  {
+    "id": "SJ087-1",
+    "product": "SJ087",
+    "metal": "Yellow gold 18K",
+    "gem": "Opal",
+    "size": "40"
+  },
+  {
+    "id": "SJ087-2",
+    "product": "SJ087",
+    "metal": "Rose gold 18K",
+    "gem": "Tourmaline",
+    "size": "40"
+  },
+  {
+    "id": "SJ088-0",
+    "product": "SJ088",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "40"
+  },
+  {
+    "id": "SJ088-1",
+    "product": "SJ088",
+    "metal": "Yellow gold 18K",
+    "gem": "Pearl",
+    "size": "40"
+  },
+  {
+    "id": "SJ088-2",
+    "product": "SJ088",
+    "metal": "Rose gold 18K",
+    "gem": "Tanzanite",
+    "size": "40"
+  },
+  {
+    "id": "SJ089-0",
+    "product": "SJ089",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ089-1",
+    "product": "SJ089",
+    "metal": "Rose gold 18K",
+    "gem": "Citrine",
+    "size": "40"
+  },
+  {
+    "id": "SJ089-2",
+    "product": "SJ089",
+    "metal": "Silver 925",
+    "gem": "Lab-grown-diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ090-0",
+    "product": "SJ090",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "40"
+  },
+  {
+    "id": "SJ090-1",
+    "product": "SJ090",
+    "metal": "Yellow gold 18K",
+    "gem": "Tourmaline",
+    "size": "40"
+  },
+  {
+    "id": "SJ090-2",
+    "product": "SJ090",
+    "metal": "Silver 925",
+    "gem": "Amethyst",
+    "size": "40"
+  },
+  {
+    "id": "SJ091-0",
+    "product": "SJ091",
+    "metal": "Silver 925",
+    "gem": "Sapphire",
+    "size": "40"
+  },
+  {
+    "id": "SJ091-1",
+    "product": "SJ091",
+    "metal": "Yellow gold 18K",
+    "gem": "Tanzanite",
+    "size": "40"
+  },
+  {
+    "id": "SJ091-2",
+    "product": "SJ091",
+    "metal": "Rose gold 18K",
+    "gem": "Garnet",
+    "size": "40"
+  },
+  {
+    "id": "SJ092-0",
+    "product": "SJ092",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "40"
+  },
+  {
+    "id": "SJ092-1",
+    "product": "SJ092",
+    "metal": "Yellow gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ092-2",
+    "product": "SJ092",
+    "metal": "Rose gold 18K",
+    "gem": "Aquamarine",
+    "size": "40"
+  },
+  {
+    "id": "SJ093-0",
+    "product": "SJ093",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ093-1",
+    "product": "SJ093",
+    "metal": "Rose gold 18K",
+    "gem": "Amethyst",
+    "size": "40"
+  },
+  {
+    "id": "SJ093-2",
+    "product": "SJ093",
+    "metal": "White gold 18K",
+    "gem": "Topaz",
+    "size": "40"
+  },
+  {
+    "id": "SJ094-0",
+    "product": "SJ094",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "40"
+  },
+  {
+    "id": "SJ094-1",
+    "product": "SJ094",
+    "metal": "Yellow gold 18K",
+    "gem": "Garnet",
+    "size": "40"
+  },
+  {
+    "id": "SJ094-2",
+    "product": "SJ094",
+    "metal": "White gold 18K",
+    "gem": "Peridot",
+    "size": "40"
+  },
+  {
+    "id": "SJ095-0",
+    "product": "SJ095",
+    "metal": "White gold 18K",
+    "gem": "Sapphire",
+    "size": "40"
+  },
+  {
+    "id": "SJ095-1",
+    "product": "SJ095",
+    "metal": "Yellow gold 18K",
+    "gem": "Aquamarine",
+    "size": "40"
+  },
+  {
+    "id": "SJ095-2",
+    "product": "SJ095",
+    "metal": "Rose gold 18K",
+    "gem": "Opal",
+    "size": "40"
+  },
+  {
+    "id": "SJ096-0",
+    "product": "SJ096",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "40"
+  },
+  {
+    "id": "SJ096-1",
+    "product": "SJ096",
+    "metal": "Yellow gold 18K",
+    "gem": "Topaz",
+    "size": "40"
+  },
+  {
+    "id": "SJ096-2",
+    "product": "SJ096",
+    "metal": "Rose gold 18K",
+    "gem": "Pearl",
+    "size": "40"
+  },
+  {
+    "id": "SJ097-0",
+    "product": "SJ097",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ097-1",
+    "product": "SJ097",
+    "metal": "Rose gold 18K",
+    "gem": "Peridot",
+    "size": "40"
+  },
+  {
+    "id": "SJ097-2",
+    "product": "SJ097",
+    "metal": "Platinum 950",
+    "gem": "Citrine",
+    "size": "40"
+  },
+  {
+    "id": "SJ098-0",
+    "product": "SJ098",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "40"
+  },
+  {
+    "id": "SJ098-1",
+    "product": "SJ098",
+    "metal": "Yellow gold 18K",
+    "gem": "Opal",
+    "size": "40"
+  },
+  {
+    "id": "SJ098-2",
+    "product": "SJ098",
+    "metal": "Platinum 950",
+    "gem": "Tourmaline",
+    "size": "40"
+  },
+  {
+    "id": "SJ099-0",
+    "product": "SJ099",
+    "metal": "Platinum 950",
+    "gem": "Sapphire",
+    "size": "40"
+  },
+  {
+    "id": "SJ099-1",
+    "product": "SJ099",
+    "metal": "Yellow gold 18K",
+    "gem": "Pearl",
+    "size": "40"
+  },
+  {
+    "id": "SJ099-2",
+    "product": "SJ099",
+    "metal": "Rose gold 18K",
+    "gem": "Tanzanite",
+    "size": "40"
+  },
+  {
+    "id": "SJ100-0",
+    "product": "SJ100",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "40"
+  },
+  {
+    "id": "SJ100-1",
+    "product": "SJ100",
+    "metal": "Yellow gold 18K",
+    "gem": "Citrine",
+    "size": "40"
+  },
+  {
+    "id": "SJ100-2",
+    "product": "SJ100",
+    "metal": "Rose gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "40"
+  },
+  {
+    "id": "SJ101-0",
+    "product": "SJ101",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "18"
+  },
+  {
+    "id": "SJ101-1",
+    "product": "SJ101",
+    "metal": "Rose gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "18"
+  },
+  {
+    "id": "SJ101-2",
+    "product": "SJ101",
+    "metal": "White gold 18K",
+    "gem": "Aquamarine",
+    "size": "18"
+  },
+  {
+    "id": "SJ102-0",
+    "product": "SJ102",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "18"
+  },
+  {
+    "id": "SJ102-1",
+    "product": "SJ102",
+    "metal": "Yellow gold 18K",
+    "gem": "Amethyst",
+    "size": "18"
+  },
+  {
+    "id": "SJ102-2",
+    "product": "SJ102",
+    "metal": "White gold 18K",
+    "gem": "Topaz",
+    "size": "18"
+  },
+  {
+    "id": "SJ103-0",
+    "product": "SJ103",
+    "metal": "White gold 18K",
+    "gem": "Sapphire",
+    "size": "18"
+  },
+  {
+    "id": "SJ103-1",
+    "product": "SJ103",
+    "metal": "Yellow gold 18K",
+    "gem": "Garnet",
+    "size": "18"
+  },
+  {
+    "id": "SJ103-2",
+    "product": "SJ103",
+    "metal": "Rose gold 18K",
+    "gem": "Peridot",
+    "size": "18"
+  },
+  {
+    "id": "SJ104-0",
+    "product": "SJ104",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "18"
+  },
+  {
+    "id": "SJ104-1",
+    "product": "SJ104",
+    "metal": "Yellow gold 18K",
+    "gem": "Aquamarine",
+    "size": "18"
+  },
+  {
+    "id": "SJ104-2",
+    "product": "SJ104",
+    "metal": "Rose gold 18K",
+    "gem": "Opal",
+    "size": "18"
+  },
+  {
+    "id": "SJ105-0",
+    "product": "SJ105",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "18"
+  },
+  {
+    "id": "SJ105-1",
+    "product": "SJ105",
+    "metal": "Rose gold 18K",
+    "gem": "Topaz",
+    "size": "18"
+  },
+  {
+    "id": "SJ105-2",
+    "product": "SJ105",
+    "metal": "Platinum 950",
+    "gem": "Pearl",
+    "size": "18"
+  },
+  {
+    "id": "SJ106-0",
+    "product": "SJ106",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "18"
+  },
+  {
+    "id": "SJ106-1",
+    "product": "SJ106",
+    "metal": "Yellow gold 18K",
+    "gem": "Peridot",
+    "size": "18"
+  },
+  {
+    "id": "SJ106-2",
+    "product": "SJ106",
+    "metal": "Platinum 950",
+    "gem": "Citrine",
+    "size": "18"
+  },
+  {
+    "id": "SJ107-0",
+    "product": "SJ107",
+    "metal": "Platinum 950",
+    "gem": "Sapphire",
+    "size": "18"
+  },
+  {
+    "id": "SJ107-1",
+    "product": "SJ107",
+    "metal": "Yellow gold 18K",
+    "gem": "Opal",
+    "size": "18"
+  },
+  {
+    "id": "SJ107-2",
+    "product": "SJ107",
+    "metal": "Rose gold 18K",
+    "gem": "Tourmaline",
+    "size": "18"
+  },
+  {
+    "id": "SJ108-0",
+    "product": "SJ108",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "18"
+  },
+  {
+    "id": "SJ108-1",
+    "product": "SJ108",
+    "metal": "Yellow gold 18K",
+    "gem": "Pearl",
+    "size": "18"
+  },
+  {
+    "id": "SJ108-2",
+    "product": "SJ108",
+    "metal": "Rose gold 18K",
+    "gem": "Tanzanite",
+    "size": "18"
+  },
+  {
+    "id": "SJ109-0",
+    "product": "SJ109",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "18"
+  },
+  {
+    "id": "SJ109-1",
+    "product": "SJ109",
+    "metal": "Rose gold 18K",
+    "gem": "Citrine",
+    "size": "18"
+  },
+  {
+    "id": "SJ109-2",
+    "product": "SJ109",
+    "metal": "Silver 925",
+    "gem": "Lab-grown-diamond",
+    "size": "18"
+  },
+  {
+    "id": "SJ110-0",
+    "product": "SJ110",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "18"
+  },
+  {
+    "id": "SJ110-1",
+    "product": "SJ110",
+    "metal": "Yellow gold 18K",
+    "gem": "Tourmaline",
+    "size": "18"
+  },
+  {
+    "id": "SJ110-2",
+    "product": "SJ110",
+    "metal": "Silver 925",
+    "gem": "Amethyst",
+    "size": "18"
+  },
+  {
+    "id": "SJ111-0",
+    "product": "SJ111",
+    "metal": "Silver 925",
+    "gem": "Sapphire",
+    "size": "18"
+  },
+  {
+    "id": "SJ111-1",
+    "product": "SJ111",
+    "metal": "Yellow gold 18K",
+    "gem": "Tanzanite",
+    "size": "18"
+  },
+  {
+    "id": "SJ111-2",
+    "product": "SJ111",
+    "metal": "Rose gold 18K",
+    "gem": "Garnet",
+    "size": "18"
+  },
+  {
+    "id": "SJ112-0",
+    "product": "SJ112",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "18"
+  },
+  {
+    "id": "SJ112-1",
+    "product": "SJ112",
+    "metal": "Yellow gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "18"
+  },
+  {
+    "id": "SJ112-2",
+    "product": "SJ112",
+    "metal": "Rose gold 18K",
+    "gem": "Aquamarine",
+    "size": "18"
+  },
+  {
+    "id": "SJ113-0",
+    "product": "SJ113",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "18"
+  },
+  {
+    "id": "SJ113-1",
+    "product": "SJ113",
+    "metal": "Rose gold 18K",
+    "gem": "Amethyst",
+    "size": "18"
+  },
+  {
+    "id": "SJ113-2",
+    "product": "SJ113",
+    "metal": "White gold 18K",
+    "gem": "Topaz",
+    "size": "18"
+  },
+  {
+    "id": "SJ114-0",
+    "product": "SJ114",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "18"
+  },
+  {
+    "id": "SJ114-1",
+    "product": "SJ114",
+    "metal": "Yellow gold 18K",
+    "gem": "Garnet",
+    "size": "18"
+  },
+  {
+    "id": "SJ114-2",
+    "product": "SJ114",
+    "metal": "White gold 18K",
+    "gem": "Peridot",
+    "size": "18"
+  },
+  {
+    "id": "SJ115-0",
+    "product": "SJ115",
+    "metal": "White gold 18K",
+    "gem": "Sapphire",
+    "size": "18"
+  },
+  {
+    "id": "SJ115-1",
+    "product": "SJ115",
+    "metal": "Yellow gold 18K",
+    "gem": "Aquamarine",
+    "size": "18"
+  },
+  {
+    "id": "SJ115-2",
+    "product": "SJ115",
+    "metal": "Rose gold 18K",
+    "gem": "Opal",
+    "size": "18"
+  },
+  {
+    "id": "SJ116-0",
+    "product": "SJ116",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "18"
+  },
+  {
+    "id": "SJ116-1",
+    "product": "SJ116",
+    "metal": "Yellow gold 18K",
+    "gem": "Topaz",
+    "size": "18"
+  },
+  {
+    "id": "SJ116-2",
+    "product": "SJ116",
+    "metal": "Rose gold 18K",
+    "gem": "Pearl",
+    "size": "18"
+  },
+  {
+    "id": "SJ117-0",
+    "product": "SJ117",
+    "metal": "Yellow gold 18K",
+    "gem": "Diamond",
+    "size": "18"
+  },
+  {
+    "id": "SJ117-1",
+    "product": "SJ117",
+    "metal": "Rose gold 18K",
+    "gem": "Peridot",
+    "size": "18"
+  },
+  {
+    "id": "SJ117-2",
+    "product": "SJ117",
+    "metal": "Platinum 950",
+    "gem": "Citrine",
+    "size": "18"
+  },
+  {
+    "id": "SJ118-0",
+    "product": "SJ118",
+    "metal": "Rose gold 18K",
+    "gem": "Ruby",
+    "size": "18"
+  },
+  {
+    "id": "SJ118-1",
+    "product": "SJ118",
+    "metal": "Yellow gold 18K",
+    "gem": "Opal",
+    "size": "18"
+  },
+  {
+    "id": "SJ118-2",
+    "product": "SJ118",
+    "metal": "Platinum 950",
+    "gem": "Tourmaline",
+    "size": "18"
+  },
+  {
+    "id": "SJ119-0",
+    "product": "SJ119",
+    "metal": "Platinum 950",
+    "gem": "Sapphire",
+    "size": "18"
+  },
+  {
+    "id": "SJ119-1",
+    "product": "SJ119",
+    "metal": "Yellow gold 18K",
+    "gem": "Pearl",
+    "size": "18"
+  },
+  {
+    "id": "SJ119-2",
+    "product": "SJ119",
+    "metal": "Rose gold 18K",
+    "gem": "Tanzanite",
+    "size": "18"
+  },
+  {
+    "id": "SJ120-0",
+    "product": "SJ120",
+    "metal": "Yellow gold 22K",
+    "gem": "Emerald",
+    "size": "18"
+  },
+  {
+    "id": "SJ120-1",
+    "product": "SJ120",
+    "metal": "Yellow gold 18K",
+    "gem": "Citrine",
+    "size": "18"
+  },
+  {
+    "id": "SJ120-2",
+    "product": "SJ120",
+    "metal": "Rose gold 18K",
+    "gem": "Lab-grown-diamond",
+    "size": "18"
+  }
+]

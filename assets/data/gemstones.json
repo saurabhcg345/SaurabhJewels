@@ -1,0 +1,107 @@
+[
+  {
+    "id": "G0",
+    "name": "Diamond",
+    "origin": "Imitation",
+    "rate": 480,
+    "color": "#eaffff"
+  },
+  {
+    "id": "G1",
+    "name": "Ruby",
+    "origin": "Natural concept",
+    "rate": 700,
+    "color": "#b21338"
+  },
+  {
+    "id": "G2",
+    "name": "Sapphire",
+    "origin": "Natural concept",
+    "rate": 920,
+    "color": "#195ba7"
+  },
+  {
+    "id": "G3",
+    "name": "Emerald",
+    "origin": "Natural concept",
+    "rate": 1140,
+    "color": "#008459"
+  },
+  {
+    "id": "G4",
+    "name": "Lab-grown-diamond",
+    "origin": "Laboratory-grown",
+    "rate": 1360,
+    "color": "#ffffff"
+  },
+  {
+    "id": "G5",
+    "name": "Amethyst",
+    "origin": "Natural concept",
+    "rate": 1580,
+    "color": "#814482"
+  },
+  {
+    "id": "G6",
+    "name": "Garnet",
+    "origin": "Natural concept",
+    "rate": 1800,
+    "color": "#821b21"
+  },
+  {
+    "id": "G7",
+    "name": "Aquamarine",
+    "origin": "Natural concept",
+    "rate": 2020,
+    "color": "#74cade"
+  },
+  {
+    "id": "G8",
+    "name": "Topaz",
+    "origin": "Natural concept",
+    "rate": 2240,
+    "color": "#eaa645"
+  },
+  {
+    "id": "G9",
+    "name": "Peridot",
+    "origin": "Natural concept",
+    "rate": 2460,
+    "color": "#b1bc22"
+  },
+  {
+    "id": "G10",
+    "name": "Opal",
+    "origin": "Natural concept",
+    "rate": 2680,
+    "color": "#adcfcf"
+  },
+  {
+    "id": "G11",
+    "name": "Pearl",
+    "origin": "Imitation",
+    "rate": 2900,
+    "color": "#ffeedd"
+  },
+  {
+    "id": "G12",
+    "name": "Citrine",
+    "origin": "Natural concept",
+    "rate": 3120,
+    "color": "#f4bb31"
+  },
+  {
+    "id": "G13",
+    "name": "Tourmaline",
+    "origin": "Natural concept",
+    "rate": 3340,
+    "color": "#d84774"
+  },
+  {
+    "id": "G14",
+    "name": "Tanzanite",
+    "origin": "Natural concept",
+    "rate": 3560,
+    "color": "#4545bf"
+  }
+]

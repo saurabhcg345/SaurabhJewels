@@ -1,0 +1,134 @@
+[
+  {
+    "id": "B0",
+    "name": "Traditional Maharashtrian \u00b7 Aara",
+    "items": {
+      "SJ081": 1,
+      "SJ001": 1,
+      "SJ061": 1
+    },
+    "discount": 4,
+    "occasion": "Traditional Maharashtrian"
+  },
+  {
+    "id": "B1",
+    "name": "Royal heritage \u00b7 Noor",
+    "items": {
+      "SJ082": 1,
+      "SJ002": 1,
+      "SJ062": 1
+    },
+    "discount": 5,
+    "occasion": "Royal heritage"
+  },
+  {
+    "id": "B2",
+    "name": "Contemporary bridal \u00b7 Leela",
+    "items": {
+      "SJ083": 1,
+      "SJ003": 1,
+      "SJ063": 1
+    },
+    "discount": 6,
+    "occasion": "Contemporary bridal"
+  },
+  {
+    "id": "B3",
+    "name": "Minimalist bridal \u00b7 Tara",
+    "items": {
+      "SJ084": 1,
+      "SJ004": 1,
+      "SJ064": 1
+    },
+    "discount": 7,
+    "occasion": "Minimalist bridal"
+  },
+  {
+    "id": "B4",
+    "name": "Reception \u00b7 Veda",
+    "items": {
+      "SJ085": 1,
+      "SJ005": 1,
+      "SJ065": 1
+    },
+    "discount": 8,
+    "occasion": "Reception"
+  },
+  {
+    "id": "B5",
+    "name": "Engagement \u00b7 Nila",
+    "items": {
+      "SJ086": 1,
+      "SJ006": 1,
+      "SJ066": 1
+    },
+    "discount": 9,
+    "occasion": "Engagement"
+  },
+  {
+    "id": "B6",
+    "name": "Festive wedding \u00b7 Isha",
+    "items": {
+      "SJ087": 1,
+      "SJ007": 1,
+      "SJ067": 1
+    },
+    "discount": 4,
+    "occasion": "Festive wedding"
+  },
+  {
+    "id": "B7",
+    "name": "Temple-inspired \u00b7 Pari",
+    "items": {
+      "SJ088": 1,
+      "SJ008": 1,
+      "SJ068": 1
+    },
+    "discount": 5,
+    "occasion": "Temple-inspired"
+  },
+  {
+    "id": "B8",
+    "name": "Traditional Maharashtrian \u00b7 Meera",
+    "items": {
+      "SJ089": 1,
+      "SJ009": 1,
+      "SJ069": 1
+    },
+    "discount": 6,
+    "occasion": "Traditional Maharashtrian"
+  },
+  {
+    "id": "B9",
+    "name": "Royal heritage \u00b7 Avni",
+    "items": {
+      "SJ090": 1,
+      "SJ010": 1,
+      "SJ070": 1
+    },
+    "discount": 7,
+    "occasion": "Royal heritage"
+  },
+  {
+    "id": "B10",
+    "name": "Contemporary bridal \u00b7 Jiya",
+    "items": {
+      "SJ091": 1,
+      "SJ011": 1,
+      "SJ071": 1
+    },
+    "discount": 8,
+    "occasion": "Contemporary bridal"
+  },
+  {
+    "id": "B11",
+    "name": "Minimalist bridal \u00b7 Indu",
+    "items": {
+      "SJ092": 1,
+      "SJ012": 1,
+      "SJ072": 1
+    },
+    "discount": 9,
+    "occasion": "Minimalist bridal"
+  }
+]
